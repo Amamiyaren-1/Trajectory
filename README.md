@@ -6,7 +6,7 @@ Trajectory 保存这五条项目线的开发轨迹。我把当时的任务、工
 
 **5 条项目线**　·　**79 个 Codex / ChatGPT 主会话，563 轮协作**　·　**30 组 Dot 代表性工程干预**
 
-[Dot 开发实践](#dot) · [MultiAgent 的真实应用](#multiagent) · [五个项目的发展史](#projects) · [经验与评测](#learning)
+[Dot 开发实践](#dot) · [MultiAgent 的真实应用](#multiagent) · [五个项目的发展史](#projects) · [经验与评测](#learning) · **[按关注方向阅读](docs/profile.md)**
 
 <table>
   <tr>
