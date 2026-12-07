@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="1248" viewBox="0 0 420 1248" role="img" aria-labelledby="title desc">
+<title id="title">五个项目的发展轨迹</title>
+<desc id="desc">五项目轨迹的窄屏版。每张卡展示一个项目的阶段。MultiAgent 卡展示两条并行实现路线到 Arturia 实际应用的分支关系。</desc>
+<rect width="420" height="1248" fill="#f0f4fc"/>
+<g font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="18" y="36" font-size="24" font-weight="650" fill="#18315f">五个项目的发展轨迹</text>
+<text x="18" y="62" font-size="13" font-weight="400" fill="#506381">各条线独立展开，开发阶段有重叠。</text>
+<rect x="10" y="82" width="400" height="218" rx="9" fill="#ffffff"/>
+<rect x="10" y="82" width="4" height="218" rx="2" fill="#ca9d3b"/>
+<text x="25" y="111" font-size="20" font-weight="650" fill="#18315f">Learning Radar</text>
+<text x="25" y="133" font-size="13" font-weight="400" fill="#506381">9 月起 · 个人学习助手</text>
+<rect x="24" y="152" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="152" width="3" height="50" rx="1" fill="#ca9d3b"/>
+<text x="37" y="173" font-size="15" font-weight="600" fill="#18315f">发现与深读</text>
+<text x="37" y="191" font-size="12" font-weight="400" fill="#506381">初筛 · 原始材料</text>
+<rect x="222" y="152" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="152" width="3" height="50" rx="1" fill="#ca9d3b"/>
+<text x="235" y="173" font-size="15" font-weight="600" fill="#18315f">后台任务</text>
+<text x="235" y="191" font-size="12" font-weight="400" fill="#506381">持久运行 · 周报</text>
+<rect x="24" y="235" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="235" width="3" height="50" rx="1" fill="#ca9d3b"/>
+<text x="37" y="256" font-size="15" font-weight="600" fill="#18315f">产品体验</text>
+<text x="37" y="274" font-size="12" font-weight="400" fill="#506381">选档 · 阅读 · 登录</text>
+<rect x="222" y="235" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="235" width="3" height="50" rx="1" fill="#ca9d3b"/>
+<text x="235" y="256" font-size="15" font-weight="600" fill="#18315f">公开发布</text>
+<text x="235" y="274" font-size="12" font-weight="400" fill="#506381">仓库 · 产品演示</text>
+<path d="M202 177H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 173L218 177L213 181" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M309 206V218H111V231" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 226L111 231L115 226" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 260H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 256L218 260L213 264" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="10" y="314" width="400" height="218" rx="9" fill="#ffffff"/>
+<rect x="10" y="314" width="4" height="218" rx="2" fill="#3b9c91"/>
+<text x="25" y="343" font-size="20" font-weight="650" fill="#18315f">Arturia</text>
+<text x="25" y="365" font-size="13" font-weight="400" fill="#506381">10 月起 · 角色对话终端</text>
+<rect x="24" y="384" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="384" width="3" height="50" rx="1" fill="#3b9c91"/>
+<text x="37" y="405" font-size="15" font-weight="600" fill="#18315f">剧情资料</text>
+<text x="37" y="423" font-size="12" font-weight="400" fill="#506381">分包 · 来源 · 语境</text>
+<rect x="222" y="384" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="384" width="3" height="50" rx="1" fill="#3b9c91"/>
+<text x="235" y="405" font-size="15" font-weight="600" fill="#18315f">语音与对话</text>
+<text x="235" y="423" font-size="12" font-weight="400" fill="#506381">日语语音 · 实际试听</text>
+<rect x="24" y="467" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="467" width="3" height="50" rx="1" fill="#3b9c91"/>
+<text x="37" y="488" font-size="15" font-weight="600" fill="#18315f">记忆与关系</text>
+<text x="37" y="506" font-size="12" font-weight="400" fill="#506381">历史 · 信赖 · 续聊</text>
+<rect x="222" y="467" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="467" width="3" height="50" rx="1" fill="#3b9c91"/>
+<text x="235" y="488" font-size="15" font-weight="600" fill="#18315f">双角色终端</text>
+<text x="235" y="506" font-size="12" font-weight="400" fill="#506381">角色入口 · 界面迭代</text>
+<path d="M202 409H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 405L218 409L213 413" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M309 438V450H111V463" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 458L111 463L115 458" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 492H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 488L218 492L213 496" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="10" y="546" width="400" height="218" rx="9" fill="#ffffff"/>
+<rect x="10" y="546" width="4" height="218" rx="2" fill="#8171bb"/>
+<text x="25" y="575" font-size="20" font-weight="650" fill="#18315f">MultiAgent</text>
+<text x="25" y="597" font-size="13" font-weight="400" fill="#506381">两条实现 · 实际项目应用</text>
+<rect x="125" y="611" width="170" height="29" rx="5" fill="#f5f7fc"/>
+<text x="143" y="631" font-size="15" font-weight="600" fill="#18315f">跨项目模型分工</text>
+<rect x="24" y="660" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="660" width="3" height="50" rx="1" fill="#8171bb"/>
+<text x="37" y="681" font-size="15" font-weight="600" fill="#18315f">编码调度器</text>
+<text x="37" y="699" font-size="12" font-weight="400" fill="#506381">工作区 · 会话 · 审查</text>
+<rect x="222" y="660" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="660" width="3" height="50" rx="1" fill="#8171bb"/>
+<text x="235" y="681" font-size="15" font-weight="600" fill="#18315f">Python / API</text>
+<text x="235" y="699" font-size="12" font-weight="400" fill="#506381">并行分析 · 归并</text>
+<path d="M210 640V650H111V656 M210 650H309V656" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 651L111 656L115 651 M305 651L309 656L313 651" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M111 714V723H309V714 M210 723V730" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="101" y="731" width="218" height="25" rx="5" fill="#ece7f6"/>
+<text x="124" y="749" font-size="14" font-weight="600" fill="#18315f">Arturia 剧情资料实践</text>
+<rect x="10" y="778" width="400" height="218" rx="9" fill="#ffffff"/>
+<rect x="10" y="778" width="4" height="218" rx="2" fill="#4d7ac1"/>
+<text x="25" y="807" font-size="20" font-weight="650" fill="#18315f">Unity</text>
+<text x="25" y="829" font-size="13" font-weight="400" fill="#506381">9 月起 · 动作与环境研发</text>
+<rect x="24" y="848" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="848" width="3" height="50" rx="1" fill="#4d7ac1"/>
+<text x="37" y="869" font-size="15" font-weight="600" fill="#18315f">动作与攀爬</text>
+<text x="37" y="887" font-size="12" font-weight="400" fill="#506381">隔离重构 · 动画衔接</text>
+<rect x="222" y="848" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="848" width="3" height="50" rx="1" fill="#4d7ac1"/>
+<text x="235" y="869" font-size="15" font-weight="600" fill="#18315f">可玩地图</text>
+<text x="235" y="887" font-size="12" font-weight="400" fill="#506381">真实输入 · 跑酷路线</text>
+<rect x="24" y="931" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="931" width="3" height="50" rx="1" fill="#4d7ac1"/>
+<text x="37" y="952" font-size="15" font-weight="600" fill="#18315f">URP 与环境</text>
+<text x="37" y="970" font-size="12" font-weight="400" fill="#506381">角色 · 光照 · 材质</text>
+<rect x="222" y="931" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="931" width="3" height="50" rx="1" fill="#4d7ac1"/>
+<text x="235" y="952" font-size="15" font-weight="600" fill="#18315f">Dot 整景开发</text>
+<text x="235" y="970" font-size="12" font-weight="400" fill="#506381">多路制作 · 独立审查</text>
+<path d="M202 873H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 869L218 873L213 877" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M309 902V914H111V927" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 922L111 927L115 922" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 956H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 952L218 956L213 960" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="10" y="1010" width="400" height="218" rx="9" fill="#ffffff"/>
+<rect x="10" y="1010" width="4" height="218" rx="2" fill="#c6745c"/>
+<text x="25" y="1039" font-size="20" font-weight="650" fill="#18315f">空间 UI</text>
+<text x="25" y="1061" font-size="13" font-weight="400" fill="#506381">11 月起 · 参考研究与创作</text>
+<rect x="24" y="1080" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="1080" width="3" height="50" rx="1" fill="#c6745c"/>
+<text x="37" y="1101" font-size="15" font-weight="600" fill="#18315f">参考研究</text>
+<text x="37" y="1119" font-size="12" font-weight="400" fill="#506381">空间关系 · 运动 · 声音</text>
+<rect x="222" y="1080" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="1080" width="3" height="50" rx="1" fill="#c6745c"/>
+<text x="235" y="1101" font-size="15" font-weight="600" fill="#18315f">动态临摹</text>
+<text x="235" y="1119" font-size="12" font-weight="400" fill="#506381">同帧 · 原速 · 对照</text>
+<rect x="24" y="1163" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="24" y="1163" width="3" height="50" rx="1" fill="#c6745c"/>
+<text x="37" y="1184" font-size="15" font-weight="600" fill="#18315f">原创筛选</text>
+<text x="37" y="1202" font-size="12" font-weight="400" fill="#506381">新构图 · 方向取舍</text>
+<rect x="222" y="1163" width="174" height="50" rx="6" fill="#f5f7fc"/>
+<rect x="222" y="1163" width="3" height="50" rx="1" fill="#c6745c"/>
+<text x="235" y="1184" font-size="15" font-weight="600" fill="#18315f">空间地图</text>
+<text x="235" y="1202" font-size="12" font-weight="400" fill="#506381">全息站区 · 地形交互</text>
+<path d="M202 1105H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 1101L218 1105L213 1109" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M309 1134V1146H111V1159" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 1154L111 1159L115 1154" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 1188H218" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 1184L218 1188L213 1192" fill="none" stroke="#a4b4d1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="738" viewBox="0 0 1000 738" role="img" aria-labelledby="title desc">
+  <title id="title">Dot 协作与共享渲染知识库</title>
+  <desc id="desc">主协调者按目标和工作约定分工，维护当前任务状态。共享渲染知识库独立保存参考工程、源码、适用条件、实机证据和失败经验，供协调、研究、制作和审查按任务读取。研究、实验和审查结果经核对后回写，用于后续工作。这是历史工作方式与约定，复用效果仍在改进。</desc>
+  <rect width="1000" height="738" fill="#edf1fc"/>
+  <g font-family="Barlow, Bahnschrift, Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="24" y="36" font-size="25" font-weight="650" fill="#1a3264">基于 Dot 的协作与知识积累</text>
+    <text x="24" y="62" font-size="17" fill="#506381">目标：逐步形成熟悉 Unity 渲染、能够复用经验的多 Agent 团队</text>
+
+    <rect x="24" y="86" width="200" height="67" rx="7" fill="#f9fbff"/>
+    <text x="39" y="114" font-size="21" font-weight="650" fill="#1a3264">我</text>
+    <text x="39" y="139" font-size="16" fill="#1a3264">目标、授权与重大取舍</text>
+    <rect x="294" y="86" width="290" height="67" rx="7" fill="#273f80"/>
+    <text x="310" y="114" font-size="21" font-weight="650" fill="#f9fbff">主协调 Agent</text>
+    <text x="310" y="139" font-size="16" fill="#f9fbff">读取知识、分派任务、核对后继</text>
+    <rect x="656" y="86" width="320" height="67" rx="7" fill="#dce6fa"/>
+    <text x="672" y="114" font-size="20" font-weight="650" fill="#1a3264">工作约定 / 当前任务状态</text>
+    <text x="672" y="139" font-size="15" fill="#1a3264">分工与授权 · 基线、负责人、阻塞、下一步</text>
+    <path d="M230 119H286m-8-6 8 6-8 6" fill="none" stroke="#506a9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M592 119H648m-8-6 8 6-8 6m-40-12-8 6 8 6" fill="none" stroke="#506a9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M439 193V161m-6 8 6-8 6 8" fill="none" stroke="#4367a6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="454" y="179" font-size="15" fill="#4367a6">规划时读取</text>
+    <rect x="24" y="199" width="952" height="111" rx="9" fill="#cfdef8" stroke="#7899cb" stroke-width="1.3"/>
+    <text x="43" y="231" font-size="25" font-weight="650" fill="#1a3264">共享渲染知识库</text>
+    <text x="43" y="261" font-size="18" fill="#1a3264">参考工程与源码 · 适用条件 · 实机对照 · 失败原因 · 复现入口</text>
+    <text x="43" y="288" font-size="16" fill="#405779">保留领域经验，供不同 Agent 在下一轮任务中继续使用</text>
+
+    <path d="M500 310V351H168V371m-6-8 6 8 6-8M500 351V371m-6-8 6 8 6-8M500 351H832V371m-6-8 6 8 6-8" fill="none" stroke="#4367a6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="519" y="337" font-size="15" fill="#4367a6">按任务读取相关条目</text>
+    <rect x="24" y="379" width="288" height="85" rx="7" fill="#dce6fa"/>
+    <text x="40" y="409" font-size="21" font-weight="650" fill="#1a3264">云端研究 Agent</text>
+    <text x="40" y="435" font-size="16" fill="#1a3264">查参考工程、机制与适用条件</text>
+    <text x="40" y="455" font-size="14" fill="#506381">研究可与本机制作并行</text>
+    <rect x="356" y="379" width="288" height="85" rx="7" fill="#dce6fa"/>
+    <text x="372" y="409" font-size="20" font-weight="650" fill="#1a3264">云端制作 / 本机 Unity</text>
+    <text x="372" y="435" font-size="16" fill="#1a3264">候选、实测与原生画面</text>
+    <text x="372" y="455" font-size="14" fill="#506381">共享 Unity 场景保持单写</text>
+    <rect x="688" y="379" width="288" height="85" rx="7" fill="#b9e2d9"/>
+    <text x="704" y="409" font-size="21" font-weight="650" fill="#1a3264">独立审查 Agent</text>
+    <text x="704" y="435" font-size="16" fill="#1a3264">核对实际输入、版本与效果</text>
+    <text x="704" y="455" font-size="14" fill="#506381">说明通过、退回与未验证项</text>
+    <path d="M318 421H348m-7-5 7 5-7 5M650 421H680m-7-5 7 5-7 5" fill="none" stroke="#506a9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M832 464V491H500V514m-6-8 6 8 6-8" fill="none" stroke="#506a9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="356" y="522" width="620" height="70" rx="7" fill="#f9fbff"/>
+    <text x="373" y="550" font-size="21" font-weight="650" fill="#1a3264">主协调者复核整景</text>
+    <text x="373" y="576" font-size="16" fill="#1a3264">结合画面调整路线；低风险按授权继续，重大取舍交给我</text>
+    <path d="M168 464V624m-6-8 6 8 6-8M666 592V624m-6-8 6 8 6-8" fill="none" stroke="#506a9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="184" y="544" font-size="15" fill="#506381">研究结论与反例</text>
+
+    <rect x="24" y="632" width="952" height="61" rx="7" fill="#d7e9ef"/>
+    <text x="42" y="658" font-size="20" font-weight="650" fill="#1a3264">经核对后回写</text>
+    <text x="42" y="681" font-size="16" fill="#1a3264">研究结论、实验结果、失败原因与审查取舍，连同适用条件进入下一轮积累</text>
+    <path d="M976 660H989V253H979m7-5-7 5 7 5" fill="none" stroke="#4367a6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="720" font-size="14" fill="#506381">历史工作方式与约定；复用效果仍在改进</text>
+  </g>
+</svg>

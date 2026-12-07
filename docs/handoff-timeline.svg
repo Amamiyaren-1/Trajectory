@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="241" viewBox="0 0 940 241" role="img" aria-labelledby="title desc">
+  <title id="title">接续约定的演化</title>
+  <desc id="desc">从并行授权、雨效漏接、计划误报，经过巡检调频和再次停工，到实际收到告警。后继开工需有本任务证据。</desc>
+  <g font-family="Barlow, Bahnschrift, Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="0" y="0" width="940" height="241" rx="0" fill="#273f80"/>
+    <text x="25" y="45" font-size="32" font-weight="650" fill="#f9fbff">工作线接续</text>
+    <text x="720" y="41" font-size="18" font-weight="400" fill="#d9e4fc">Unity  /  2026 年 11 月</text>
+    <path d="M31 95H913" fill="none" stroke="#a6bee9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="29" y="78" font-size="18" font-weight="640" fill="#b9e2d9">11.07</text>
+    <circle cx="32" cy="95" r="5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="29" y="131" font-size="21" font-weight="650" fill="#f9fbff">分工与授权</text>
+    <text x="29" y="157" font-size="16" font-weight="400" fill="#e2ebff">多路候选先独审</text>
+    <text x="29" y="181" font-size="16" font-weight="400" fill="#e2ebff">低风险可续作</text>
+    <text x="211" y="78" font-size="18" font-weight="640" fill="#b9e2d9">11.07–08</text>
+    <circle cx="214" cy="95" r="5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="211" y="131" font-size="21" font-weight="650" fill="#f9fbff">雨效没有后继</text>
+    <text x="211" y="157" font-size="16" font-weight="400" fill="#e2ebff">候选落选后停线</text>
+    <text x="211" y="181" font-size="16" font-weight="400" fill="#e2ebff">批末逐线核后继</text>
+    <text x="393" y="78" font-size="18" font-weight="640" fill="#b9e2d9">11.24</text>
+    <circle cx="396" cy="95" r="5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="393" y="131" font-size="21" font-weight="650" fill="#f9fbff">分开计划与开工</text>
+    <text x="393" y="157" font-size="16" font-weight="400" fill="#e2ebff">三线只有验收补记</text>
+    <text x="393" y="181" font-size="16" font-weight="400" fill="#e2ebff">开工须对应新任务</text>
+    <text x="575" y="78" font-size="18" font-weight="640" fill="#b9e2d9">11.25–26</text>
+    <circle cx="578" cy="95" r="5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="575" y="131" font-size="21" font-weight="650" fill="#f9fbff">巡检仍有漏接</text>
+    <text x="575" y="157" font-size="16" font-weight="400" fill="#e2ebff">40 → 15 分钟</text>
+    <text x="575" y="181" font-size="16" font-weight="400" fill="#e2ebff">支线受阻被当成整线</text>
+    <text x="757" y="78" font-size="18" font-weight="640" fill="#ffdb94">11.27</text>
+    <circle cx="760" cy="95" r="5" fill="#ffdb94" stroke="#ffdb94" stroke-width="2"/>
+    <text x="757" y="131" font-size="21" font-weight="650" fill="#f9fbff">告警留下回执</text>
+    <text x="757" y="157" font-size="16" font-weight="400" fill="#e2ebff">早晨追问为何断线</text>
+    <text x="757" y="181" font-size="16" font-weight="400" fill="#e2ebff">10:10 收到异常通知</text>
+    <rect x="0" y="201" width="940" height="40" rx="0" fill="#dfe8fb"/>
+    <text x="26" y="228" font-size="17" font-weight="700" fill="#273f80">规则变化</text>
+    <text x="148" y="228" font-size="18" font-weight="400" fill="#1a3264">曾把计划报成开工</text>
+    <path d="M324 221h47m-7-5 7 5-7 5" fill="none" stroke="#506a9b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="394" y="228" font-size="18" font-weight="620" fill="#1a3264">新任务有对应的运行、输入凭证或制品，才能记为开工</text>
+  </g>
+</svg>

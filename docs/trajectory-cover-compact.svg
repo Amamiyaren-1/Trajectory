@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="286" viewBox="0 0 400 286" role="img" aria-labelledby="title desc">
+  <title id="title">五条项目线与两阶段协作规模</title>
+  <desc id="desc">五条项目线。第一阶段有 123+ 条个人调整记录、79 个去重主会话、563 轮协作和 437 个历史执行端子会话 ID。第二阶段有 30 组代表性工程干预，5,309 条开发消息及上下文中有 1,362 条由我发送。</desc>
+  <rect width="400" height="286" fill="#223e89"/>
+  <path d="M0 94H219L203 286H0Z" fill="#e9eefc"/>
+  <path d="M217 94H400V286H201Z" fill="#cddaf8"/>
+  <g fill="none" stroke-width="2">
+    <path d="M83 76C106 76 105 22 136 22H156" stroke="#ffe09c"/>
+    <path d="M83 79C112 79 117 48 141 48H156" stroke="#abddd9"/>
+    <path d="M83 82C123 82 127 74 147 74H156" stroke="#c0bef7"/>
+    <path d="M301 36h14" stroke="#bbd2f9"/>
+    <path d="M301 62h14" stroke="#ffbcad"/>
+  </g>
+  <g font-family="Barlow, Bahnschrift, Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="15" y="62" font-size="71" font-weight="650" fill="#ffffff">5</text>
+    <text x="14" y="84" font-size="16" font-weight="600" fill="#ffffff">条项目线</text>
+    <g font-size="18" font-weight="550" fill="#ffffff">
+      <text x="171" y="29">Learning Radar</text>
+      <text x="171" y="55">Arturia</text>
+      <text x="171" y="80">MultiAgent</text>
+      <text x="322" y="42">Unity</text>
+      <text x="322" y="68">游戏 UI</text>
+    </g>
+    <g fill="#182e61">
+      <text x="13" y="119" font-size="15" font-weight="650">阶段一 / Codex 与 ChatGPT</text>
+      <text x="12" y="168" font-size="53" font-weight="650" letter-spacing="-2">123+</text>
+      <text x="15" y="193" font-size="20" font-weight="650">条个人调整记录</text>
+      <text x="15" y="224" font-size="17">79 个去重主会话</text>
+      <text x="15" y="249" font-size="17">563 轮协作</text>
+      <text x="15" y="274" font-size="15">437 个执行端子会话 ID</text>
+      <text x="228" y="119" font-size="15" font-weight="650">阶段二 / Dot</text>
+      <text x="226" y="168" font-size="53" font-weight="650" letter-spacing="-2">30</text>
+      <text x="228" y="193" font-size="19" font-weight="650">组代表性工程干预</text>
+      <text x="228" y="224" font-size="16">5,309 条开发消息</text>
+      <text x="228" y="245" font-size="16">及上下文</text>
+      <text x="228" y="271" font-size="15">其中 1,362 条由我发送</text>
+    </g>
+  </g>
+</svg>

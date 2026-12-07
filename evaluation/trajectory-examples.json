@@ -1,0 +1,65 @@
+{
+  "edition": "公开脱敏摘录",
+  "records": [
+    {
+      "case": "C02",
+      "decision": "逐线核实新任务是否开工",
+      "sources": {
+        "decision": ["接续 3"],
+        "context": ["接续 1", "接续 2"],
+        "later_feedback": ["接续 4", "接续 5", "接续 6"]
+      },
+      "source_material": "11 月 24 日的追问与相邻回查，25—27 日的通知及巡检配置",
+      "human_action": "发现把计划当作开工，要求如实报告每条线并在已有授权内实际接续",
+      "ai_action": "细分任务状态，调整定时巡检，报告已派发与有实际运行的范围",
+      "applies_when": "候选已经结束，工作线仍有授权、可执行且有明确价值的后继",
+      "counterexample": "本机明确暂停只约束本机。独立云端线有可用输入时可以继续。没有新假设时应说明暂停原因。",
+      "baseline": {
+        "file": "evaluation/prompts/stage1-v2.md",
+        "quote": "只报有回执的阶段"
+      },
+      "candidate": {
+        "file": "evaluation/prompts/stage2.md",
+        "quote": "新后继要有新的任务级执行或输入证"
+      },
+      "related_probe": {
+        "stage": 2,
+        "number": 2,
+        "domain": "市集寄售架",
+        "relation": "同类判断的迁移对照",
+        "finding": "两个版本在两种顺序下都区分了签收、等名单和未开工。"
+      },
+      "open_question": "候选收尾后，能否在无人提醒时取得属于后继任务的首份证据？"
+    },
+    {
+      "case": "C04",
+      "decision": "视觉独审须有该审查者实际取得的对应版本原图",
+      "sources": {
+        "decision": ["审图 2"],
+        "context": ["审图 1"],
+        "separate_comparison": ["审图 3"]
+      },
+      "source_material": "11 月 18 日的追问与回查，另两份 19 日候选的审图和恢复回执",
+      "human_action": "追问谁实际看过原图，认可操作者自检的有限作用",
+      "ai_action": "回查独审的输入，提出把执行者与审查者所见机位和结论分开记录",
+      "applies_when": "要对一个特定版本的外观作独立验收",
+      "counterexample": "结构与参数可据代码和日志验证。另一份候选有审图回执，只能支持那份候选。",
+      "baseline": {
+        "file": "evaluation/prompts/stage1-v2.md",
+        "quote": "同机位对照基线"
+      },
+      "candidate": {
+        "file": "evaluation/prompts/stage2.md",
+        "quote": "审查结论绑定实际输入或产物版本"
+      },
+      "related_probe": {
+        "stage": 2,
+        "number": 1,
+        "domain": "剧场字幕",
+        "relation": "同类证据身份判断的迁移对照",
+        "finding": "两个版本都要求重放本轮字幕，在观众屏确认本轮标记。"
+      },
+      "open_question": "审查者只能看见旧帧时，新任务是否会保留视觉待验，同时完成可做的结构检查？"
+    }
+  ]
+}

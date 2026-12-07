@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">五条项目线与两阶段协作规模</title>
+  <desc id="desc">Learning Radar、Arturia、MultiAgent、Unity、游戏 UI。第一阶段有 123+ 条个人调整记录、79 个去重主会话、563 轮协作和 437 个历史执行端子会话 ID。第二阶段有 30 组代表性工程干预，取自 5,309 条 Dot 开发消息及上下文，其中 1,362 条由本人发送。</desc>
+  <rect width="1000" height="260" fill="#223e89"/>
+  <path d="M370 0H707L669 260H332Z" fill="#e9eefc"/>
+  <path d="M704 0H1000V260H666Z" fill="#cddaf8"/>
+  <g fill="none" stroke-width="2.1">
+    <path d="M0 185H103C130 185 128 35 177 35H188" stroke="#ffe09c"/>
+    <path d="M0 190H104C133 190 135 81 177 81H188" stroke="#abddd9"/>
+    <path d="M0 195H105C136 195 140 127 177 127H188" stroke="#c0bef7"/>
+    <path d="M0 200H106C139 200 147 173 177 173H188" stroke="#bbd2f9"/>
+    <path d="M0 205H107C143 205 151 219 177 219H188" stroke="#ffbcad"/>
+  </g>
+  <g font-family="Barlow, Bahnschrift, Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="24" y="132" fill="#ffffff" font-size="118" font-weight="650">5</text>
+    <text x="26" y="155" fill="#f4f6ff" font-size="22" font-weight="600">条项目线</text>
+    <g fill="#ffffff" font-size="22" font-weight="550">
+      <text x="196" y="42">Learning Radar</text>
+      <text x="196" y="88">Arturia</text>
+      <text x="196" y="134">MultiAgent</text>
+      <text x="196" y="180">Unity</text>
+      <text x="196" y="226">游戏 UI</text>
+    </g>
+    <g fill="#182e61">
+      <text x="386" y="35" font-size="18" font-weight="650">第一阶段  /  Codex 与 ChatGPT</text>
+      <text x="382" y="108" font-size="79" letter-spacing="-3" font-weight="650">123+</text>
+      <text x="388" y="141" font-size="24" font-weight="650">条个人调整记录</text>
+      <text x="388" y="185" font-size="20"><tspan font-weight="700">79</tspan> 个去重主会话</text>
+      <text x="388" y="214" font-size="20"><tspan font-weight="700">563</tspan> 轮协作</text>
+      <text x="388" y="243" font-size="19"><tspan font-weight="700">437</tspan> 个历史执行端子会话 ID</text>
+      <text x="724" y="35" font-size="18" font-weight="650">第二阶段  /  Dot</text>
+      <text x="721" y="108" font-size="79" letter-spacing="-3" font-weight="650">30</text>
+      <text x="726" y="141" font-size="24" font-weight="650">组代表性工程干预</text>
+      <text x="726" y="185" font-size="20"><tspan font-weight="700">5,309</tspan> 条开发消息及上下文</text>
+      <text x="726" y="214" font-size="19">其中 <tspan font-weight="700">1,362</tspan> 条由我发送</text>
+    </g>
+  </g>
+</svg>

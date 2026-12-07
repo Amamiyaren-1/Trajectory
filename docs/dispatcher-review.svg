@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="216" viewBox="0 0 1024 216" role="img" aria-labelledby="title desc">
+  <title id="title">MultiAgent 独立验收，同一次写入失败的两次结果</title>
+  <desc id="desc">旧实现直接写目标 JSON，失败后原文件变空，两项测试一项失败。修订版先写临时文件，再原子替换，失败时原内容保留，两项测试通过。</desc>
+  <rect width="1024" height="216" rx="14" fill="#132322"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="36" y="44" fill="#f0f5ed" font-size="26" font-weight="650">写入失败时，旧文件还在吗？</text>
+    <text x="988" y="41" text-anchor="end" fill="#add2c6" font-size="15">MultiAgent · 独立验收</text>
+    <path d="M36 65H988M504 84V184" stroke="#415955" fill="none"/>
+    <text x="36" y="105" fill="#f2af98" font-size="19" font-weight="600">修订前</text>
+    <text x="532" y="105" fill="#93e0bd" font-size="19" font-weight="600">修订后</text>
+    <text x="36" y="142" fill="#f3f6f1" font-size="24">直接写目标文件 → 原内容清空</text>
+    <text x="532" y="142" fill="#f3f6f1" font-size="24">临时文件、原子替换 → 保留旧内容</text>
+    <text x="36" y="177" fill="#d3bab1" font-size="17" font-family="ui-monospace, monospace">Ran 2 tests  ·  FAILED (failures=1)</text>
+    <text x="532" y="177" fill="#b7d9c7" font-size="17" font-family="ui-monospace, monospace">Ran 2 tests  ·  OK</text>
+  </g>
+</svg>

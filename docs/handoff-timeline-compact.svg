@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="297" viewBox="0 0 402 297" role="img" aria-labelledby="title desc">
+  <title id="title">接续约定的演化</title>
+  <desc id="desc">从并行授权、雨效漏接、计划误报，经过巡检调频和再次停工，到实际收到告警。后继开工需有本任务证据。</desc>
+  <g font-family="Barlow, Bahnschrift, Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <rect x="0" y="0" width="402" height="297" rx="0" fill="#273f80"/>
+    <text x="15" y="30" font-size="23" font-weight="650" fill="#f9fbff">工作线接续</text>
+    <text x="213" y="29" font-size="15" font-weight="400" fill="#d9e4fc">Unity / 2026 年 11 月</text>
+    <path d="M21 55V220" fill="none" stroke="#b5cbee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="21" cy="57" r="4.5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="34" y="61" font-size="16" font-weight="650" fill="#b9e2d9">11.07</text>
+    <text x="119" y="61" font-size="15.3" font-weight="550" fill="#f9fbff">多路候选独审，低风险可续作</text>
+    <circle cx="21" cy="97" r="4.5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="34" y="101" font-size="16" font-weight="650" fill="#b9e2d9">11.07–08</text>
+    <text x="119" y="101" font-size="15.3" font-weight="550" fill="#f9fbff">雨效落选后，下一轮没有人做</text>
+    <circle cx="21" cy="137" r="4.5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="34" y="141" font-size="16" font-weight="650" fill="#b9e2d9">11.24</text>
+    <text x="119" y="141" font-size="15.3" font-weight="550" fill="#f9fbff">三线只有补记，分开计划与开工</text>
+    <circle cx="21" cy="177" r="4.5" fill="#b9e2d9" stroke="#b9e2d9" stroke-width="2"/>
+    <text x="34" y="181" font-size="16" font-weight="650" fill="#b9e2d9">11.25–26</text>
+    <text x="119" y="181" font-size="15.3" font-weight="550" fill="#f9fbff">巡检调频，建筑支线仍被判整线受阻</text>
+    <circle cx="21" cy="217" r="4.5" fill="#ffdb94" stroke="#ffdb94" stroke-width="2"/>
+    <text x="34" y="221" font-size="16" font-weight="650" fill="#ffdb94">11.27</text>
+    <text x="119" y="221" font-size="15.3" font-weight="550" fill="#f9fbff">早晨再漏接，10:10 收到异常通知</text>
+    <rect x="0" y="240" width="402" height="57" rx="0" fill="#dfe8fb"/>
+    <text x="14" y="262" font-size="17" font-weight="700" fill="#1a3264">新规则</text>
+    <text x="83" y="262" font-size="16" font-weight="400" fill="#1a3264">新任务有对应的运行、输入凭证</text>
+    <text x="83" y="285" font-size="16" font-weight="400" fill="#1a3264">或制品，才能记为开工。</text>
+  </g>
+</svg>

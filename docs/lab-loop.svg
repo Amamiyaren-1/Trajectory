@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="274" viewBox="0 0 600 274" role="img" aria-labelledby="title desc">
+  <title id="title">受 JYY Lab 3 启发的反馈与评测流程</title>
+  <desc id="desc">真实工程失败后由本人干预，结合当时条件提炼提示词与反例，冻结版本，再隔离作答、对照评分。失误和新任务反馈回到下一轮蒸馏，旧版本保留。</desc>
+  <rect width="600" height="274" fill="#edf1fb"/>
+  <g fill="none" stroke="#52679b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M252 46H307m-7-6 7 6-7 6"/>
+    <path d="M435 70V99m-6-7 6 7 6-7"/>
+    <path d="M307 136H252m7-6-7 6 7 6"/>
+    <path d="M145 162V193m-6-7 6 7 6-7"/>
+    <path d="M252 227H307m-7-6 7 6-7 6"/>
+    <path d="M535 226H574V135H550m7-6-7 6 7 6" stroke-dasharray="4 4"/>
+  </g>
+  <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <g fill="#1b356e" font-size="27" font-weight="650">
+      <text x="25" y="41">真实工程失败</text>
+      <text x="324" y="41">本人干预</text>
+      <text x="324" y="133">经验蒸馏</text>
+      <text x="25" y="133">冻结版本</text>
+      <text x="25" y="224">隔离作答与评测</text>
+      <text x="324" y="224">下一轮反馈</text>
+    </g>
+    <g fill="#374f7c" font-size="20">
+      <text x="26" y="69">留存现象和当时的条件</text>
+      <text x="325" y="69">记录观察、决定与结果</text>
+      <text x="325" y="160">提炼规则、适用范围和反例</text>
+      <text x="26" y="160">固定提示词、题面和评分标准</text>
+      <text x="26" y="251">与基线对照，按维度评分</text>
+      <text x="325" y="251">保留失误，收集新样本</text>
+    </g>
+  </g>
+</svg>

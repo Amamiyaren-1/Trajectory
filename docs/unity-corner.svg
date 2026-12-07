@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="234" viewBox="0 0 670 234" role="img" aria-labelledby="title desc">
+  <title id="title">Unity 固定 90° 内角的双掌运动轨迹</title>
+  <desc id="desc">左图为俯视投影。按动作进度每 5% 取最近一帧，以同一比例绘制左右掌的世界坐标。方块是起点，圆点是终点。末帧到各自新抓点的三维距离为左掌 5.0 毫米、右掌 4.8 毫米。</desc>
+  <rect width="670" height="234" fill="#ebf2f1"/>
+  <path d="M88 54H272V29H63V205H88Z" fill="#d4dfde"/>
+  <path d="M88 205V54H272" fill="none" stroke="#546f77" stroke-width="2"/>
+  <path d="M88 74H109V54" fill="none" stroke="#869d9f"/>
+  <path d="M286 22V212" stroke="#bacdd0"/>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M167.7 54.4 L159.9 57.7 L142.5 65.6 L122.3 75.4 L109.3 80.5 L91.0 86.9 L84.1 87.5 L82.7 86.5 L82.6 84.9 L82.1 83.6 L80.4 84.9 L78.0 94.3 L77.8 118.6 L78.4 145.6 L78.7 167.2 L77.7 188.3 L78.3 194.0 L79.9 194.1 L82.2 193.8 L85.9 192.9 L89.2 192.9" stroke="#12675b"/>
+    <path d="M230.4 53.6 L231.4 51.8 L233.4 47.5 L234.5 44.0 L234.6 42.5 L233.1 41.5 L226.0 41.8 L195.6 40.4 L162.1 40.2 L131.3 41.7 L114.9 43.6 L113.8 43.8 L114.8 42.8 L116.5 43.1 L118.4 44.5 L121.5 47.7 L119.8 55.3 L111.0 73.4 L102.9 97.8 L94.8 117.5 L88.4 130.3" stroke="#69438c" stroke-dasharray="5 3"/>
+  </g>
+  <rect x="163.7" y="50.4" width="8" height="8" fill="#12675b"/>
+  <rect x="226.4" y="49.6" width="8" height="8" fill="#69438c"/>
+  <circle cx="89.2" cy="192.9" r="4.4" fill="#12675b"/>
+  <circle cx="88.4" cy="130.3" r="4.4" fill="#69438c"/>
+  <g font-family="Barlow, Bahnschrift, Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <g fill="#395965" font-size="17">
+      <text x="210" y="23">旧墙</text>
+      <text x="22" y="175">新墙</text>
+      <text x="141" y="222">俯视投影</text>
+    </g>
+    <text x="313" y="53" fill="#163746" font-size="29" font-weight="650">双掌离新抓点有多远？</text>
+    <text x="314" y="87" fill="#395965" font-size="20">90° 内角转身结束时的实测距离</text>
+    <text x="311" y="156" fill="#12675b" font-size="51" font-weight="650">5.0<tspan font-size="22"> mm</tspan></text>
+    <text x="487" y="156" fill="#69438c" font-size="51" font-weight="650">4.8<tspan font-size="22"> mm</tspan></text>
+    <path d="M316 182h31" stroke="#12675b" stroke-width="3"/>
+    <path d="M492 182h31" stroke="#69438c" stroke-width="3" stroke-dasharray="5 3"/>
+    <text x="356" y="189" fill="#163746" font-size="21">左掌</text>
+    <text x="532" y="189" fill="#163746" font-size="21">右掌</text>
+  </g>
+</svg>
