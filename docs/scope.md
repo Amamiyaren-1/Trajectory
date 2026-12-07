@@ -1,5 +1,7 @@
 # 版本、分母与重复事件
 
+本次叙述修订补入已有档案中的短引文，重新核对本人反馈与 Agent 提案的先后，未扩充下表的历史统计。各页使用的原始消息、归档原话和复述有所区别，见[引文说明](records.md#reading)。
+
 <picture>
   <source media="(max-width: 680px)" srcset="trajectory-cover-compact.svg">
   <img src="trajectory-cover.svg" alt="五条项目线。Codex / ChatGPT 阶段有 123+ 条个人调整，Dot 阶段有 30 组代表性工程干预。两个分母分别统计。">

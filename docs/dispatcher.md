@@ -1,6 +1,6 @@
 # Codex–CommandCode MultiAgent · 独立编码调度器
 
-这是已完结的本地 Python CLI。Codex 担任主控，CommandCode 是执行端，Arturia 是它的主要应用。我提出跨项目复用、模型选择与主控独立验收的要求，反馈了日常授权弹窗等使用问题。AI 参与架构细化、代码实现和测试。Dot 的多角色实践另有自己的平台与运行记录。[Arturia 的实际分包交付](deliveries.md#arturia) · [Dot 工作约定](workflow.md)
+这是已完结的本地 Python CLI。它来自我对跨项目复用、任务续作、按任务选模型和主控独立验收的要求：Codex 担任主控，CommandCode 是执行端，AI 细化架构并完成代码和测试。两个独立工程验证之后，我将它用于 Arturia 的真实资料工作，也在日常使用中反馈过反复弹出 Windows 授权窗口的问题。[当时的需求与选择](projects/multiagent.md#tool-requirements) · [Arturia 的分包请求](multiagent.md#arturia-dispatch)
 
 ## 一项改动怎样进入原项目
 
@@ -38,9 +38,12 @@ if unauthorized or hashlib.sha256(patch.read_bytes()).hexdigest() != digest:
     raise DispatchError("Workspace changed after review; review again")
 ```
 
+<a id="review-failure"></a>
 ## 一次故障怎样检验这套机制
 
-早期双项目验收中，执行端交回了业务 CLI。主控刻意让一次 JSON 写入失败，再读取原文件，发现旧内容被清空。反例随反馈交回执行会话。修订后先写临时文件再原子替换，同一独立测试从两项中一项失败变为两项通过。出错的文件属于被调度的示例项目，调度器维护任务状态的 SQLite 另有测试。[故障样本与前后结果](deliveries.md#dispatcher-validation)
+早期双项目验收中，执行端交回了业务 CLI。主控 Agent 刻意让一次 JSON 写入失败，再读取原文件，发现旧内容被清空。它将反例交回原执行会话，修订后先写临时文件再原子替换，同一独立测试从两项中一项失败变为两项通过。
+
+我提出主控不能只接受执行端自测报告；这次故障的构造、定位与代码修复由 Agent 完成。出错的文件属于被调度的示例项目，调度器维护任务状态的 SQLite 另有测试。[故障样本与前后结果](deliveries.md#dispatcher-validation)
 
 早期双项目快照记录 5 项任务、11 次执行，8 次进入待审、3 次失败。恢复原件后，调度器的 25 项受控测试、两个示例项目的 28 项和 8 项测试均可复跑。已测范围包括同模型续接、跨模型交接、心跳中断、取消、超时和审后补丁变化。历史已有两种执行模型的联调记录，项目级 MCP 自动接入和 Unity Editor 多实例协调仍待实现。
 
