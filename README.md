@@ -8,6 +8,8 @@ Trajectory 保存这五条项目线的开发轨迹。我把当时的任务、工
 
 [Dot 开发实践](#dot) · [MultiAgent 的真实应用](#multiagent) · [五个项目的发展史](#projects) · [经验与评测](#learning) · **[按关注方向阅读](docs/profile.md)**
 
+**[Coding Agent：游戏引擎、Blender 与 Web](docs/profile.md#coding-agent)** · 工具接口、Skills、上下文管理、长程任务评测，以及开发轨迹与反馈的积累。
+
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://www.bilibili.com/video/BV11PCgzYEme/"><img src="docs/grayridge-loading.jpg" width="100%" alt="《灰脊》实机演示：点击货舱后，青色读盘和橙色点阵字刚在山景前亮起"></a><br><strong>《灰脊》配送终端</strong><br><a href="https://www.bilibili.com/video/BV11PCgzYEme/">实机演示</a> · <a href="https://github.com/Amamiyaren-1/DeathStranding-ui-study">GitHub</a></td>
@@ -83,9 +85,11 @@ Arturia 需要整理角色在原作中的语言、行为和关系。我在这个
 
 ### Unity · 从可玩动作到整景研发
 
-先保住原有玩法，再在独立工程里重构攀爬、转角、翻越和跑酷；随后接入 URP 角色与环境表现，把目标扩展到有风格、能实际游玩的街区。后期在 Dot 中持续推进光照、材质、雨水、建筑和地图制作，也由此形成多路研究、候选制作、独立审查与知识积累的协作方式。动作阶段已有成果，环境线仍在推进。
+我先与 Codex 在独立工程中推进攀爬、转角、翻越和跑酷重构，再把目标扩展到角色所在的街区：场景既要能走，也要在正常游戏视角下成立。研发从 URP 街区推进到 F3 与 Oasis 研发副本，地图另有可编辑的 Blender 武陵分段走览；部分候选保留，部分在实玩和画面对照后返工或冻结。
 
-[发展史](docs/projects/unity.md) · [Dot 工作流](docs/workflow.md) · GitHub：待补公开地址 · 动作与整景演示：待补
+项目逐渐形成研究、制作、Unity 验证与审查并行的工作方式。12 月 8 日的记录展示了渲染和两路地图怎样在给定目标后跨一天接续，以及云端重置、候选失败和本机暂停时怎样继续。详细页面保留各阶段成果、我的判断和仍待解决的问题，并附早期手写塔防的试玩入口。
+
+[成果与完整发展史](docs/projects/unity.md) · [多 Agent 工作流与一天实录](docs/unity-run.md#day-run) · [Dot 工作流](docs/workflow.md)
 
 ### 死亡搁浅 UI 与动效研究 · 从参考分析到空间地图
 
