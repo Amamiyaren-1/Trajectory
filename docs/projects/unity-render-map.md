@@ -1,6 +1,6 @@
 # Unity｜从原街区、F3 到 Oasis 研发副本
 
-[Unity 成果总览](unity.md) · [早期工程](unity-history.md) · [渲染研发](unity-render-map.md) · [武陵地图](unity-map.md) · [一天的协作实录](../unity-run.md)
+[Unity 成果总览](unity.md) · [早期工程](unity-history.md) · [渲染研发](unity-render-map.md) · [武陵地图](unity-map.md) · [一天的协作实录](../unity-run.md) · [完整图证附录（138 项）](unity-gallery.md)
 
 这条渲染线从 10 月的角色外观、茶店橱窗和水岸开始。到 12 月，我们已经能用正常的第一人称控制器走进自制院廊，并在研发副本中运行晴、阴、雨和恢复过程。期间留下了许多可重开、可对照的工作版本，也经历了几次明显的路线调整：从局部材质转向整景，从简化试验转向完整 Sample，再把自有内容和动态天气接进已有的高质量环境。目前，跨场景稳定复用和完整天气过程的画质仍是待解决的问题。
 
@@ -38,6 +38,29 @@
 10 月 31 日，Dot 读到三台相机，取回了 960×540 的沿街画面。另一次写入试验中，窗口里的材质变成橙色，工具也返回成功，磁盘上的材质却没保存。于是，后续把显式保存、检查序列化、重开读取、恢复原态和核对保护文件连成一套步骤，确认改动真正留在工程里。
 
 一次重新照明后的对照还出现过严重斑块，但在不重烘、只重载同一套光照图后，斑块消失了，因此旧图不能再被当作稳定复现的问题；西院暗部则依然存在。到 11 月 2 日，MORI 的背光灯箱、暖色服务层、Reading 仅发光的字样，以及建筑和树的有效修改，已经能在可重开的累计版本中一起查看。新暖灯槽虽把柜面抬灰，却没有照亮预期的石地，这项候选未合入。〔V3-R02〕
+<!-- UNITY_V4_FIGURES_START render-00 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-018"></a>
+<a href="../assets/unity/figure-006-4c2770cfc5b3.jpg"><img src="../assets/unity/figure-006-4c2770cfc5b3.jpg" width="100%" alt="首次通过 MCP 获取街区游戏相机画面"></a><br>
+<strong>首次通过 MCP 获取街区游戏相机画面</strong><br>Dot 通过本机 MCP 读取 Unity 场景，并取得游戏相机画面。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-019"></a>
+<a href="../assets/unity/figure-007-ee1ad2a470c5.jpg"><img src="../assets/unity/figure-007-ee1ad2a470c5.jpg" width="100%" alt="材质写盘、重开、还原"></a><br>
+<strong>材质写盘、重开、还原</strong><br>隔离小场景中的绿→橙→绿：修改画面、显式保存资产，再检查重开与恢复。<br><sub>Unity 隔离功能验证 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-00 -->
+
+<!-- UNITY_V4_FIGURES_START render-02-placement-override -->
+<a id="v4-figure-024"></a>
+<p><a href="../assets/unity/figure-008-8851ffea6050.jpg"><img src="../assets/unity/figure-008-8851ffea6050.jpg" width="100%" alt="原街区同机位回光试验：未采用方案"></a></p>
+<p><strong>原街区同机位回光试验：未采用方案</strong><br>局部檐下得到回光，但大墙出现色块，西院空间变平；保留原基线。<br><sub>Unity Game · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-02-placement-override -->
+
 
 <a id="render-03"></a>
 ## 3 · 11 月 3–11 日：晴、暮、雨分线推进，验收开始转向整街
@@ -55,6 +78,35 @@ Blender 与 Unity 的白天明暗差，也需要逐项找原因。两张对照�
 11 月 9 日，我们在隔离 Unity 环境中取得原 Sphere1 的 12 个时相，球顶能看到水珠，正面能看到流痕。这次使用参考 Graph 和数据图，校准了灯与探针，未恢复完整的 Chen 原场。M52 石板完成了开关与恢复测试，所选檐下区域没有新增圈纹；另一个边界测试却发现，指定纹理的三个点在旧 CPU 算法中为 0，实际 GPU 值约为 0.367。遮雨是否有效，需要结合实际渲染判断。
 
 随后，旧项目的可撤回内存预览把雨、湿地和雾放进同一场景，留下九张 Game 画面并恢复 Day。我能看出“有雨”，但暖室内还不突出，立面流痕像黑色刻线。雨的机制已经有了进展，持续降雨的空间气氛仍没有完成。〔V3-R03〕
+<!-- UNITY_V4_FIGURES_START render-01 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-020"></a>
+<a href="../assets/unity/figure-012-bbf1b97bb3ef.jpg"><img src="../assets/unity/figure-012-bbf1b97bb3ef.jpg" width="100%" alt="11 月 4 日 B3｜近地与前景"></a><br>
+<strong>11 月 4 日 B3｜近地与前景</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-021"></a>
+<a href="../assets/unity/figure-021-612d853d1aee.jpg"><img src="../assets/unity/figure-021-612d853d1aee.jpg" width="100%" alt="11 月 4 日 B3｜侧向檐口"></a><br>
+<strong>11 月 4 日 B3｜侧向檐口</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-022"></a>
+<a href="../assets/unity/figure-022-52ecbd7e629f.jpg"><img src="../assets/unity/figure-022-52ecbd7e629f.jpg" width="100%" alt="11 月 4 日 B3｜水庭视点：部分原日照损失"></a><br>
+<strong>11 月 4 日 B3｜水庭视点：部分原日照损失</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-023"></a>
+<a href="../assets/unity/figure-023-041b2fe3398b.jpg"><img src="../assets/unity/figure-023-041b2fe3398b.jpg" width="100%" alt="11 月 4 日 B3｜正常远景观察"></a><br>
+<strong>11 月 4 日 B3｜正常远景观察</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-01 -->
+
 
 <a id="render-04"></a>
 ## 4 · 11 月 12–15 日：完整重烘之后，重新定位整景差距
@@ -83,6 +135,18 @@ Garden 第一次同机位分层时，去掉木色和法线细节，梁上的宽�
 继续检查几个受光点后又发现，上梁不在所查灯具的直射锥内，柱面也背向它。画面中的暖色有更复杂的来源，这一轮只覆盖部分位置，还不足以量化每盏灯的贡献。另一次跨门观察到局部曝光混合，但录制随后切换了镜头，只留下局部现象，没有形成完整的第一人称入室记录。
 
 Oasis 帐布则做了两项透亮效果的关闭与恢复。关闭后，布从浅亮变为暗红，木架和地面基本不变。后来在帐外原机位复核时，我们固定太阳与烘焙，只关闭实时阴影：亮沙各处大体不变，树影消失后，前后沙坡和石头却显得平了。相较于记住探针数量，这些检查更有用的是明确哪张光照图、哪些接收对象和反射设置在什么时刻参与了画面。Sample 的原画面与资产仍归原作品，研究记录用于指导我们自己的制作。〔V3-R05〕
+<!-- UNITY_V4_FIGURES_START render-03 -->
+<a id="v4-figure-025"></a>
+<p><a href="../assets/unity/figure-025-679b74d5a7ae.jpg"><img src="../assets/unity/figure-025-679b74d5a7ae.jpg" width="100%" alt="Oasis 帐内外｜原纹样与对换"></a></p>
+<p><strong>Oasis 帐内外｜原纹样与对换</strong><br>比较原纹样与替换后的材质，单独关闭透射的效果需看对应试验。<br><sub>Unity 官方 Sample 受控对照 · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-03 -->
+
+<!-- UNITY_V4_FIGURES_START render-04 -->
+<a id="v4-figure-026"></a>
+<p><a href="../assets/unity/figure-026-28fa1e69a52c.jpg"><img src="../assets/unity/figure-026-28fa1e69a52c.jpg" width="100%" alt="Oasis 帐内日光｜Game 原帧与材质实拍"></a></p>
+<p><strong>Oasis 帐内日光｜Game 原帧与材质实拍</strong><br>在官方原场中观察日光与材质，分别检查透光来源和灯光配置。<br><sub>Unity 官方 Sample 受控对照 · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-04 -->
+
 
 <a id="render-06"></a>
 ## 6 · 11 月 17–20 日：G114 的形成，以及候选与恢复的分别验收
@@ -102,6 +166,40 @@ F2 到 F3 的首轮画面改善有限：入口石灯的开口亮了，脚边却�
 再看画面时，广角中的冷暖关系更清楚，灰墙和石阶却也偏蓝，门槛及回望收益很小。因此，D 仍保默认，B 继续作为可选。另一次铺石试验在五个机位中变化明显，却造成新旧石路叠压和入口断裂感；匿名评价四票原版、一票打平，候选撤回。自动曝光的另一条测试则沿书榭实际进出，目标触发条件没有出现，因此停止继续调整阈值。
 
 这一阶段后，我明确了 F3 的工作方式：已确认低风险、可回退的改动可以直接推进，共享工程保持唯一写者；临时实验不必每次复制整份工程，审查完成后也应继续给出下一张实机画面。〔V3-R06〕
+<!-- UNITY_V4_FIGURES_START render-05 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-027"></a>
+<a href="../assets/unity/figure-027-9bcbac6f4309.jpg"><img src="../assets/unity/figure-027-9bcbac6f4309.jpg" width="100%" alt="原 Garden 与 F3 自有庭廊"></a><br>
+<strong>原 Garden 与 F3 自有庭廊</strong><br>用于比较空间组织、光照依赖和视觉表达；Garden 为第三方 Sample 场景，F3 为自有庭廊。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-028"></a>
+<a href="../assets/unity/figure-028-bd76581236a9.jpg"><img src="../assets/unity/figure-028-bd76581236a9.jpg" width="100%" alt="G114/F3｜编辑器冷暖五机位"></a><br>
+<strong>G114/F3｜编辑器冷暖五机位</strong><br>Unity Editor 中的冷暖与质感对照；后续 25 张独立 Player PNG 属于另一轮验证。<br><sub>Unity Editor 真实采样 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-05 -->
+
+<!-- UNITY_V4_FIGURES_START render-06 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-029"></a>
+<a href="../assets/unity/figure-029-f1a82a37b3a2.jpg"><img src="../assets/unity/figure-029-f1a82a37b3a2.jpg" width="100%" alt="F3AD｜四机位比较早期与后续版本"></a><br>
+<strong>F3AD｜四机位比较早期与后续版本</strong><br>比较空间、布光和物体关系的累积变化，涉及多项改动。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-030"></a>
+<a href="../assets/unity/figure-030-7b18d6c0e43c.jpg"><img src="../assets/unity/figure-030-7b18d6c0e43c.jpg" width="100%" alt="Windows Player｜D 与 B 的五机位并排"></a><br>
+<strong>Windows Player｜D 与 B 的五机位并排</strong><br>独立 Windows Player 的静态验证，与 Editor 审查分别记录；整套角色的验收结论需另查。<br><sub>Unity Windows Player · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-06 -->
+
 
 <a id="render-07"></a>
 ## 7 · 11 月 20–22 日：夜游庭录与入口灯光，从预览走向 Unity
@@ -115,6 +213,12 @@ F2 到 F3 的首轮画面改善有限：入口石灯的开口亮了，脚边却�
 “灯远一重”使用后庭屏风和另一档漫暖光增加纵深，同时做白天同机位关灯验证。为避免白天仍明显看出夜景道具的痕迹，该工作版本保持可撤回。Agent 进一步把灯面、阻光外壳、真正的光源和材质接收面整理成按输入装配的模块，验证了入口纸灯与挡板后圆盘灯两套配置；石路分组试装后，也检查了重开结果。仅替换登记好的材质时，可以沿用本场光照图；几何改变后，则重新处理对应场景照明。
 
 这两天还取得了 Game 画面中的晴、暮、夜、雨和停雨帧。其中一条约 12 米的普通 Game 路线展示了白天到夜晚两个端点之间的中间状态，独立暮色尚未融合，各组光照也未全部通过美术验收。最后一次屏幕曲线调整让夜间纸屏清楚了一点，却使白天和暮色更灰，因而撤下。冷暖关系仍需要回到具体材质与空间中解决。〔V3-R07〕
+<!-- UNITY_V4_FIGURES_START render-07 -->
+<a id="v4-figure-031"></a>
+<p><a href="../assets/unity/figure-031-2e8f230fc2d0.jpg"><img src="../assets/unity/figure-031-2e8f230fc2d0.jpg" width="100%" alt="夜游庭录 Bay01｜三个原机位"></a></p>
+<p><strong>夜游庭录 Bay01｜三个原机位</strong><br>三个实机机位检查入口灯光，图示范围为局部亮度变化。<br><sub>Unity Game · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-07 -->
+
 
 <a id="render-08"></a>
 ## 8 · 11 月 22–24 日：水面逐步接合，W30 暴露出机制与画质的距离
@@ -134,6 +238,12 @@ W30 的争议发生在同一阶段。我希望有一套能适应不断扩大的�
 W30 用简化空间检查天空、直射、烘焙、探针与反射能否随着约 20 秒的 Unity 走览一起过渡。功能流程跑通了，木、石、暗檐和局部暖光却远不如旧 G114 成熟。我指出，W30 的粗糙画面不能被归结为 G114“还没学会”，也不接受借用一套已完成的漂亮光照图后，就宣布通用渲染已经解决。
 
 Agent 后来在两处开口试同一套生成式补光，墙面变亮，木石与石路却没有更好；简化陶染工坊中的同代码、同参数试验也没能让黑罐和光边自然起来。最终，我们保留了启用、恢复和统一状态管理的方法，W30 继续作为机制试件。可复用性已有探索，高质量环境的适配仍需继续。〔V3-R08〕
+<!-- UNITY_V4_FIGURES_START render-08 -->
+<a id="v4-figure-032"></a>
+<p><a href="../assets/unity/figure-032-e692babaae27.jpg"><img src="../assets/unity/figure-032-e692babaae27.jpg" width="100%" alt="F3 W52｜水面、反射与波纹"></a></p>
+<p><strong>F3 W52｜水面、反射与波纹</strong><br>编辑态原 GameView 中的距离变化对照，本图未提供玩家连续 Play 的记录。<br><sub>Unity 编辑态原 GameView · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-08 -->
+
 
 <a id="render-09"></a>
 ## 9 · 11 月 24–28 日：从 WH32 的切片问题，到花筏的整段空间
@@ -153,6 +263,29 @@ F449 留下了源码、两种入口类型与编译结果，但阶段二记录显
 夜景有了进展，我仍要求回到 Sample1 研究局部反射和外景光照。11 月 25 日，我们在原 Garden 编辑态中开关并恢复两盏局部灯，看到树的粗干与主枝随之改变形体表现；Oasis 的外部阴影和帐布材质也留下了明确的原场前后对照。源码、可用输入及其接收对象一并写入知识库，再用于花筏与白天场景。
 
 到 11 月 28 日，我把近期的通用性目标明确为一套制作方法：读懂陌生场景的布局与资产，选择适合的已有机制，允许不同场景采用不同配置，最后根据整景判断成败。可复用的运行时昼夜天气仍是长期目标，静态小景只承担其中一部分验证。〔V3-R09〕
+<!-- UNITY_V4_FIGURES_START render-09 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-033"></a>
+<a href="../assets/unity/figure-033-e2ecc606047f.jpg"><img src="../assets/unity/figure-033-e2ecc606047f.jpg" width="100%" alt="花筏｜从原机位望向茶室"></a><br>
+<strong>花筏｜从原机位望向茶室</strong><br>F3 本场夜景实拍，与 Garden 整体夜景分别观察。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-034"></a>
+<a href="../assets/unity/figure-034-f604cb3aa14a.jpg"><img src="../assets/unity/figure-034-f604cb3aa14a.jpg" width="100%" alt="花筏｜树干和空气层次"></a><br>
+<strong>花筏｜树干和空气层次</strong><br>两个原机位中的旧版与候选，检查树干和空气层次；全庭雨水的验收需看对应记录。<br><sub>Unity 原视角 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-09 -->
+
+<!-- UNITY_V4_FIGURES_START render-10 -->
+<a id="v4-figure-035"></a>
+<p><a href="../assets/unity/figure-035-bf53452b7c80.jpg"><img src="../assets/unity/figure-035-bf53452b7c80.jpg" width="100%" alt="花筏｜原场入口与 Unity 双机位"></a></p>
+<p><strong>花筏｜原场入口与 Unity 双机位</strong><br>保住构图是第一步，黑叶、过曝灯脚和偏蓝岸水仍可见。<br><sub>Blender 与 Unity 对照 · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-10 -->
+
 
 <a id="render-10"></a>
 ## 10 · 11 月 28–29 日：坝城、宏山采光井与青玻璃公廊
@@ -168,6 +301,37 @@ F449 留下了源码、两种入口类型与编译结果，但阶段二记录显
 青玻璃公廊随后提供了更完整、稳定的输入。第一组左 Blender、右 Unity 的对照中，双层木檐、台阶与原布局都能辨认，却出现黑铜碎斑和偏暗玻璃。我们继续查显示、取光、反射并重烘。三个正常机位复核后，第三机位的旗印恢复棕色，玻璃可辨，木构更清楚；树荫依然偏灰，其中一处石阶边缘过硬。
 
 我认可 F 作为可回退的日景底板：这次确认的是接入后保住了多少已有预览效果，与 Oasis 的画质差距仍在。B 的晴日布光也保留为另一版，没有与 F 混为一份。之后，我选择美术基础已有、结构又不同的柳桥月门验证迁移，让后续研究在明确的场景上继续积累。〔V3-R10〕
+<!-- UNITY_V4_FIGURES_START render-11 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-036"></a>
+<a href="../assets/unity/figure-036-b9bf311b4994.jpg"><img src="../assets/unity/figure-036-b9bf311b4994.jpg" width="100%" alt="F3 坝城｜四机位檐下回光"></a><br>
+<strong>F3 坝城｜四机位檐下回光</strong><br>四个机位记录局部受光变化，C22 的整幅画质仍需单独判断。<br><sub>Unity 原视角 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-037"></a>
+<a href="../assets/unity/figure-037-7c5fcd9de5a5.jpg"><img src="../assets/unity/figure-037-7c5fcd9de5a5.jpg" width="100%" alt="宏山｜茶廊改造与 Oasis"></a><br>
+<strong>宏山｜茶廊改造与 Oasis</strong><br>Unity 画面与同一研发阶段的场景参考，呈现改造后仍有的差距。<br><sub>Unity Game 与官方 Sample · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-038"></a>
+<a href="../assets/unity/figure-038-699717f0057d.jpg"><img src="../assets/unity/figure-038-699717f0057d.jpg" width="100%" alt="青玻璃公廊｜阶段底板和候选"></a><br>
+<strong>青玻璃公廊｜阶段底板和候选</strong><br>已认可为阶段底板；是否达到同类 Sample 的质感，仍需结合整景对照判断。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-11 -->
+
+<!-- UNITY_V4_FIGURES_START render-12 -->
+<a id="v4-figure-039"></a>
+<p><a href="../assets/unity/figure-039-cd1282b855bd.jpg"><img src="../assets/unity/figure-039-cd1282b855bd.jpg" width="100%" alt="坝城｜白天整景与 Oasis 的落差"></a></p>
+<p><strong>坝城｜白天整景与 Oasis 的落差</strong><br>两者场景与资产不同，用于判断整体质量差距，不作单变量比较。<br><sub>Unity Game 与官方 Sample · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-12 -->
+
 
 <a id="render-11"></a>
 ## 11 · 11 月 29 日–12 月 1 日：柳桥持续改进，最终冻结工作版
@@ -185,6 +349,37 @@ R34 最初报告浅渠与檐下变暗，发现条件错误后重新拍摄并更�
 R91 交付候选原图、三个机位与 R88／Sample 的排图，以及同一正常游戏相机的 8 秒走览。桥面到月门的日照更连贯，后廊中的栏杆与坡地也可读；树冠末端仍然碎，右檐下木石缺乏立体感，水与岸的关系也未建立。
 
 这时，我决定冻结目前最好的工作版并保留回退，把研发环境转向已有的完整高质量场景。柳桥已经经历导入、正常相机验证和多轮改进，记录中既保留这些成果，也保留它们仍不足以达到目标的原因。这次停止继续零散修改，是整条渲染线的重要取舍。〔V3-R11〕
+<!-- UNITY_V4_FIGURES_START render-13 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-040"></a>
+<a href="../assets/unity/figure-040-db40b1612788.jpg"><img src="../assets/unity/figure-040-db40b1612788.jpg" width="100%" alt="柳桥 HQ5→HQ7｜三机位与 Sample"></a><br>
+<strong>柳桥 HQ5→HQ7｜三机位与 Sample</strong><br>近景石圈与栏杆有所改善，同时保留后廊和植被仍显不足的机位。<br><sub>Unity Game 与官方 Sample · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-041"></a>
+<a href="../assets/unity/figure-041-243841d6d049.jpg"><img src="../assets/unity/figure-041-243841d6d049.jpg" width="100%" alt="柳桥 R91｜三机位、旧版与参考"></a><br>
+<strong>柳桥 R91｜三机位、旧版与参考</strong><br>月门前后与铺装有所改善，树冠、浅渠和后景仍粗糙；这一工作版随后冻结。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-042"></a>
+<a href="../assets/unity/figure-042-aba7505c992f.jpg"><img src="../assets/unity/figure-042-aba7505c992f.jpg" width="100%" alt="柳桥普通第一人称路线"></a><br>
+<strong>柳桥普通第一人称路线</strong><br>图为原视频摘帧，完整视频收录在私有媒体包中。<br><sub>Unity 原视频取帧 · 历史原件</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-13 -->
+
+<!-- UNITY_V4_FIGURES_START render-14 -->
+<a id="v4-figure-043"></a>
+<p><a href="../assets/unity/figure-043-ed7e871a41cc.jpg"><img src="../assets/unity/figure-043-ed7e871a41cc.jpg" width="100%" alt="柳桥 HQ7｜01 原尺寸实拍"></a></p>
+<p><strong>柳桥 HQ7｜01 原尺寸实拍</strong><br>按原尺寸观察候选表面，分别判断亮度变化与材质质感。<br><sub>Unity Game · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END render-14 -->
+
 
 <a id="render-12"></a>
 ## 12 · 12 月 1–3 日：保住完整 Oasis，再让自有内容成为可走的空间
@@ -208,6 +403,31 @@ R10 在同雨量下验证了外檐滴水、停雨排尽和室内不漏雨。R17�
 R38 在同一趟走览中拍到原晴、阴、降雨、停雨和恢复，雨中行走约 5.4 米。Max 对照源码和画面后发现，F7 接入了雨柱、檐流与深度雨幕，却没有向脚下地面传递湿润状态；先前独立湿石的结果不能补作这一轮的成果。一次更换石材 Shader 的尝试在开雨前就使石头异常发青，退出后恢复。
 
 到 R44，实机中才看到露天石阶随雨出现反光、停雨后湿亮消退，而檐下保持干燥。该版复晴另行拍摄，与这组画面不是同一镜头的连续时序。12 月 3 日，从同路檐下到露天的记录显示，岩坡处湿空气的远退有价值，自制径流肉眼看上去仍主要是“石阶变湿”。最难的依然是让整幅画面像在下雨，而不只是阴天加雾。原有天气功能继续保留，未通过的候选则降级处理。〔V3-R12〕
+<!-- UNITY_V4_FIGURES_START render-15 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-044"></a>
+<a href="../assets/unity/figure-000-d6d7f13d3528.jpg"><img src="../assets/unity/figure-000-d6d7f13d3528.jpg" width="100%" alt="Oasis A8｜同一条正常第一人称路线"></a><br>
+<strong>Oasis A8｜同一条正常第一人称路线</strong><br>保留官方 Sample 的原有场景与画质，接入自制的石木侧龛、地面和植被。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-045"></a>
+<a href="../assets/unity/figure-045-28ecf530f930.jpg"><img src="../assets/unity/figure-045-28ecf530f930.jpg" width="100%" alt="A8 自有区的原第一人称视频"></a><br>
+<strong>A8 自有区的原第一人称视频</strong><br>约 32 米路线穿过原场与自有区域。图为原视频摘帧，完整视频收录在私有媒体包中。<br><sub>Unity 原视频取帧 · 12 月上旬</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-046"></a>
+<a href="../assets/unity/figure-046-8ee481c576e6.jpg"><img src="../assets/unity/figure-046-8ee481c576e6.jpg" width="100%" alt="A8 同一趟走览：原晴、阴雨与复晴"></a><br>
+<strong>A8 同一趟走览：原晴、阴雨与复晴</strong><br>功能默认关闭，启用后的状态恢复与完整雨景观感分别检查。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-15 -->
+
 
 <a id="render-13"></a>
 ## 13 · 12 月 4–8 日：湖面、Garden 入口与回晴过程的继续验证
@@ -240,6 +460,43 @@ R139 接入实际方向分量与着色接收对象，现场确认 16 组绑定�
 
 随后，旧检查因状态拥有者、观察位置或时序条件变化而拒绝继续，最终原晴的 GPU 一致性未能确认。本轮私用材质已精确还原，原光照图、探针与反射盒的 CPU 引用也归还，并退出到干净编辑态。**截至这轮，R139 已完成实现和实机运行，中段有所改善，完整过渡与最终画质仍未通过验收。** 这成为下一轮需要接续的具体问题。〔V3-R13〕
 
+
+<!-- UNITY_V4_FIGURES_START render-16 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-047"></a>
+<a href="../assets/unity/figure-047-c953ce6e4fc1.jpg"><img src="../assets/unity/figure-047-c953ce6e4fc1.jpg" width="100%" alt="Garden GN68｜走进自制石木入口"></a><br>
+<strong>Garden GN68｜走进自制石木入口</strong><br>Garden 中的独立场景验证；A8 自有区的结论需由其自身记录支持。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-048"></a>
+<a href="../assets/unity/figure-048-e7660bbced77.jpg"><img src="../assets/unity/figure-048-e7660bbced77.jpg" width="100%" alt="Garden 原机位：穿廊回望"></a><br>
+<strong>Garden 原机位：穿廊回望</strong><br>图为 Unity 原视频摘帧，展示穿廊回望过程。<br><sub>Unity 原视频取帧 · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-049"></a>
+<a href="../assets/unity/figure-049-4c1193fea807.jpg"><img src="../assets/unity/figure-049-4c1193fea807.jpg" width="100%" alt="Garden 雨停后 · 薄雾散开与日光移动"></a><br>
+<strong>Garden 雨停后 · 薄雾散开与日光移动</strong><br>同一次约 15 秒的 Unity 运行：雨滴排尽、贴地雾停留后消散、阳光移动，再回到阴晨；雨仍偏淡。<br><sub>Unity Game · 20:21 · 已实证 · D08-122</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-050"></a>
+<a href="../assets/unity/figure-050-6a5177559866.jpg"><img src="../assets/unity/figure-050-6a5177559866.jpg" width="100%" alt="R138｜雨停、逐渐回暖与末帧跳亮"></a><br>
+<strong>R138｜雨停、逐渐回暖与末帧跳亮</strong><br>上排依次为檐下雨、露天雨和雨滴排尽；下排为直射回光中段、直射到位而间接光仍处阴态，以及相邻帧切回晴天间接光时的跳亮。此版未合入。<br><sub>Unity 同次真实顺序 · 21:20 · R138</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-051"></a>
+<a href="../assets/unity/figure-051-af8a4f7e6e19.jpg"><img src="../assets/unity/figure-051-af8a4f7e6e19.jpg" width="100%" alt="R139｜中段出现檐下回光，完整过程尚未跑完"></a><br>
+<strong>R139｜中段出现檐下回光，完整过程尚未跑完</strong><br>上排为旧版回晴的干阴状态及约 52% 处，下排为新候选的干阴状态及约 51% 处。两次机位相差约 10 cm、0.49°，仅作阶段观察，不作严格 A/B；这组图未提供末段或 GPU 原晴恢复的证明。<br><sub>Unity 两次真实运行 · 21:27 · R139</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END render-16 -->
 ## 留给下一轮制作的积累
 
 这条线已经沉淀出一组可复用做法：用普通游戏视角比较画面，明确材料和场景各自承担的作用，分开灯面与实际光源，按输入装配灯具，并为天气、光照和反射保留可启用、可恢复的状态。雨停、残余雨滴与受雨对象的时序也有了实际检查方法。下一次采用这些机制时，仍应先明确它要解决的画面问题，再决定如何组合。
@@ -252,4 +509,12 @@ R139 接入实际方向分量与着色接收对象，现场确认 16 组绑定�
 
 9 月的动作工程另见早期开发史。本页从 10 月中下旬的 Codex Unity 主会话与台账定位起点，逐段对照 10 月 28 日起的 Dot 冻结原文、11 月 28 日后增量档中的可见主会话和留存媒体，再结合可打开的源码包、校验记录、正常相机截图与本轮 R138／R139 现场结果。旧台账并未保留全部工具日志，部分早期 EXE 和现场截图目前只能定位到执行记录，另有历史附件尚待恢复。各阶段对应的来源按 V3-R01 至 V3-R13 收录在私有索引中。
 
-公开页面按已有发布约定使用己方制作、获准展示的附图，并说明 Sample 等第三方内容的归属；封装场景、第三方素材、参考视频帧与私有路径不随文分发。本轮仅整理历史与当前结果，没有为撰写此页重新运行、传输或修改 Unity 研发工程。
+公开页面收录已确认可公开展示的 V4 配图，并说明 Sample 等第三方内容的归属；封装场景、第三方素材源文件、完整原参考视频与私有路径不随文分发。本轮仅整理历史与当前结果，没有为撰写此页重新运行、传输或修改 Unity 研发工程。
+
+<!-- UNITY_V4_FIGURES_START render-17 -->
+## 天气运行补充图
+
+<a id="v4-figure-052"></a>
+<p><a href="../assets/unity/figure-052-a9cbf31e4464.jpg"><img src="../assets/unity/figure-052-a9cbf31e4464.jpg" width="100%" alt="Oasis A8｜原晴、阴雨与排空恢复"></a></p>
+<p><strong>Oasis A8｜原晴、阴雨与排空恢复</strong><br>原系统跑完稳阴、降雨、排空和复晴。这组图记录已有流程，不据此计入新的画质成果。<br><sub>Unity Game · 20:56 · 已实证 · D08-136</sub></p>
+<!-- UNITY_V4_FIGURES_END render-17 -->

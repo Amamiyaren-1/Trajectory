@@ -1,6 +1,6 @@
 # Unity｜原工程、动作重构与 Dot 接管
 
-[Unity 成果总览](unity.md) · [早期工程](unity-history.md) · [渲染研发](unity-render-map.md) · [武陵地图](unity-map.md) · [一天的协作实录](../unity-run.md)
+[Unity 成果总览](unity.md) · [早期工程](unity-history.md) · [渲染研发](unity-render-map.md) · [武陵地图](unity-map.md) · [一天的协作实录](../unity-run.md) · [完整图证附录（138 项）](unity-gallery.md)
 
 9 月，我想先让角色在一个可玩的空间里移动、攀爬和翻越。到了 10 月下旬，角色已经能进入独立的 URP 试玩，我又希望地图本身也值得走一走、拍下来，环境 Shader 才逐渐成为新的研发目标。**10 月 28 日把街区线交给 Dot 时，动作工程和第一代环境候选已经存在；10 月 31 日验证写入、重开和恢复后，Dot 开始直接接管部分本机执行。** 这篇从目前能找到的最早档案写起，项目本身的起步时间还需要更早的记录来确定。早期 C#、Controller 和工程改动主要由 Codex 实施，我负责提供复现、提出约束，并参与技术判断。
 
@@ -31,6 +31,12 @@
 我于是收窄当轮目标：固定一个 90° 内角，只完成角色在旧面悬挂、转身、再在新面悬挂的过程。独立演示在一次中断后的续作中跑通，末帧两手到抓点的距离约为 5.0 mm、4.8 mm。接回可操作角色时，我要求只移植已经验证的姿态和片段轨迹，并分清有符号距离与 ClosestPoint 返回的非负距离。正常输入随后能够触发内左转角并在新面悬挂，转后持续横移还没有接通。这也让我把固定角动作与完整控制链分开验收：保留下来的示意图展示前者，后者继续留作下一轮工作。〔E03〕
 
 
+
+<!-- UNITY_V4_FIGURES_START early-00 -->
+<a id="v4-figure-001"></a>
+<p><a href="../assets/unity/figure-001-a6253db28260.svg"><img src="../assets/unity/figure-001-a6253db28260.svg" width="100%" alt="固定 90° 内角：当时的采样轨迹"></a></p>
+<p><strong>固定 90° 内角：当时的采样轨迹</strong><br>原归档中的技术示意。末帧双手距各自抓点 5.0／4.8 mm，验证范围为固定内角。<br><sub>已有公开技术图 · 09/29–30 · E03</sub></p>
+<!-- UNITY_V4_FIGURES_END early-00 -->
 ## 05 · 真正连上转前、转后、退出和墙间接抓｜9 月 30 日至 10 月 4 日
 
 从独立演示接回可操作角色，还需要继续处理控制链。中断后，我要求从已落盘的检查点续接，保留已经通过的演示；同时指出，用来查询贴墙空间的躯干中心应保持稳定，不能跟随即将提交的姿态一起漂移。这一轮早期还没有完成验证。到 10 月初，内左出角后已经能反向移动，退出时却又出现新问题：大胶囊在紧贴墙的位置恢复，把角色单帧推出约 0.58 米。我因此要求先检查周围空间是否容得下胶囊，再切换形状，避免只按动作状态强行恢复。
@@ -76,6 +82,40 @@
 反射实验随后把现有图、诊断输入和现场重新捕获分开。诊断图显示 Shader 能响应连续的亮形，但场景捕获仍没有保住杯腹的亮带；候选第二版在中距离更清楚，近景却仍然分块。另一轮里杯子与叶片的颜色区分做出来了，近处依然有斑块，这些候选都没有进入正式 v3。我随后要求把范围从一只杯子扩到整间店，提供有限范围的店铺源输入，让云端交出可编辑 Blender 场景和多个镜头。次日，Unity 基线迁入了几何和近远机位，完成过一次约 67 秒的 Play；程序材质、AgX 显色、玻璃与面积光却没有一起迁入。这次“模型搬进来，画质留在外面”的经历，后来成为我选择完整保留 Sample 整场依赖的重要原因。〔E09–E10〕
 
 
+
+<!-- UNITY_V4_FIGURES_START early-01 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-002"></a>
+<a href="../assets/unity/figure-002-ffd52899c5de.jpg"><img src="../assets/unity/figure-002-ffd52899c5de.jpg" width="100%" alt="交接时的实际项目画面"></a><br>
+<strong>交接时的实际项目画面</strong><br>交给 Dot 时已有的街区。与参考图的机位不同，用于交代当时状态，不作严格 A/B。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-003"></a>
+<a href="../assets/unity/figure-003-f1b7861838e7.jpg"><img src="../assets/unity/figure-003-f1b7861838e7.jpg" width="100%" alt="整间茶店的云端渲染"></a><br>
+<strong>整间茶店的云端渲染</strong><br>依据店铺输入制作的 Blender 渲染。几何迁入 Unity 后，程序材质、面积光和显示仍需分别处理。<br><sub>Blender 原渲 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END early-01 -->
+
+<!-- UNITY_V4_FIGURES_START early-02 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-004"></a>
+<a href="../assets/unity/figure-004-904b8a85ef9d.jpg"><img src="../assets/unity/figure-004-904b8a85ef9d.jpg" width="100%" alt="茶店对照：Unity 远机位"></a><br>
+<strong>茶店对照：Unity 远机位</strong><br>此图确认场景布局得到保留；Blender 显示与材质的迁入情况需结合单独记录判断。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-005"></a>
+<a href="../assets/unity/figure-005-e8b7802331db.jpg"><img src="../assets/unity/figure-005-e8b7802331db.jpg" width="100%" alt="茶店对照：Unity 近机位"></a><br>
+<strong>茶店对照：Unity 近机位</strong><br>同一阶段保留近、远两个正常观看距离，便于检查局部与整体。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END early-02 -->
 ## 12 · Dot 接管本机 Unity，验证写入、保存与恢复｜10 月 31 日
 
 本地 Codex 先保存街区的静态基线，Dot 再取得当前场景的三机位与正常视高画面。子 Agent 也能直接读取同一场景，协作终于不再完全依赖我的转述。确认旧写者停止后，我让 Dot 接手本机制作，先做一项低风险、可回退的写入验证。第一次工具响应成功，材质在画面上也变色了，但只保存场景没有让材质资产落盘。后续执行者显式保存材质，核对序列化内容，再重开读回，完成绿→橙→绿的过程，同时确认受保护文件与原环境光状态恢复。显示变化、保存资产、重开读回和回退，至此都有了各自的验证。
@@ -83,6 +123,35 @@
 这一天还拍了街区画面与短路线移动帧。原场景里，可见天空与环境照明所用天空的强度分属两档，重开后混用会改变对照输入。修正后再看回光，部分檐下确有改善，西院层次却退步，大墙也出现色块，我因此保留旧版。短路线提供了沿街移动中可以对应检查的部分帧，主要用于观察环境；角色动作的最新状态仍要另做验收。〔E11〕
 
 
+
+<!-- UNITY_V4_FIGURES_START early-03 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-006"></a>
+<a href="../assets/unity/figure-006-4c2770cfc5b3.jpg"><img src="../assets/unity/figure-006-4c2770cfc5b3.jpg" width="100%" alt="首次通过 MCP 获取街区游戏相机画面"></a><br>
+<strong>首次通过 MCP 获取街区游戏相机画面</strong><br>Dot 通过本机 MCP 读取 Unity 场景，并取得游戏相机画面。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-007"></a>
+<a href="../assets/unity/figure-007-ee1ad2a470c5.jpg"><img src="../assets/unity/figure-007-ee1ad2a470c5.jpg" width="100%" alt="材质写盘、重开、还原"></a><br>
+<strong>材质写盘、重开、还原</strong><br>隔离小场景中的绿→橙→绿：修改画面、显式保存资产，再检查重开与恢复。<br><sub>Unity 隔离功能验证 · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-008"></a>
+<a href="../assets/unity/figure-008-8851ffea6050.jpg"><img src="../assets/unity/figure-008-8851ffea6050.jpg" width="100%" alt="原街区同机位回光试验：未采用方案"></a><br>
+<strong>原街区同机位回光试验：未采用方案</strong><br>局部檐下得到回光，但大墙出现色块，西院空间变平；保留原基线。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-009"></a>
+<a href="../assets/unity/figure-009-5ca34e13b22c.jpg"><img src="../assets/unity/figure-009-5ca34e13b22c.jpg" width="100%" alt="环境走览中的匹配帧"></a><br>
+<strong>环境走览中的匹配帧</strong><br>两条短相机路线中的环境画面对照，未覆盖角色控制器回归。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END early-03 -->
 ## 13 · 多线开始同时产出：角色回归、双楼、暮色和旧城地图｜11 月 1 日至 7 日
 
 玻璃修正候选暴露出角色自阴影和头发透明的问题。我们把对照分成旧配置、只补深度前置、再接角色组合三种条件；复制相机时曾漏掉原 Skybox 组件，后续先补回天空，再从正常视角重拍和判断。重开后的画面中，胸颈、裙下和发际的局部遮蔽有所改善，暖脸、衣料高光和动态动作仍留待后续处理。
@@ -94,6 +163,47 @@
 当时云端还在并行制作树、工坊、服务口和咖啡翼等候选。我要求先独立审查，再由主协调检查合并冲突；Unity 保持单写，小改都能撤回。这一阶段已经能同时推进多个工作面，断线后的自动续接则是在后续跨项目实践中逐渐补上的。〔E13–E14〕
 
 
+
+<!-- UNITY_V4_FIGURES_START early-04 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-010"></a>
+<a href="../assets/unity/figure-010-f3d271e32193.jpg"><img src="../assets/unity/figure-010-f3d271e32193.jpg" width="100%" alt="角色渲染的三组配置验证"></a><br>
+<strong>角色渲染的三组配置验证</strong><br>三组配置依次为旧配置、仅加深度前置、再加角色功能。组合有局部改善，单项贡献尚未独立验证。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-011"></a>
+<a href="../assets/unity/figure-011-dd8ec5a63507.jpg"><img src="../assets/unity/figure-011-dd8ec5a63507.jpg" width="100%" alt="同一 Unity 场景中两栋建筑共存与重开"></a><br>
+<strong>同一 Unity 场景中两栋建筑共存与重开</strong><br>两栋建筑共存、重开与静态显示已有验证，玩法和全区画质需看相应验收记录。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-012"></a>
+<a href="../assets/unity/figure-012-bbf1b97bb3ef.jpg"><img src="../assets/unity/figure-012-bbf1b97bb3ef.jpg" width="100%" alt="11 月 4 日 B3｜近地与前景"></a><br>
+<strong>11 月 4 日 B3｜近地与前景</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-013"></a>
+<a href="../assets/unity/figure-013-303506f105d7.jpg"><img src="../assets/unity/figure-013-303506f105d7.jpg" width="100%" alt="暮色四机位：按原曝光观察"></a><br>
+<strong>暮色四机位：按原曝光观察</strong><br>门槛与内墙已有受光，深处层次和线灯效果仍不理想。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-014"></a>
+<a href="../assets/unity/figure-014-549fef73288c.jpg"><img src="../assets/unity/figure-014-549fef73288c.jpg" width="100%" alt="三庭院：可编辑的 Blender 原视图"></a><br>
+<strong>三庭院：可编辑的 Blender 原视图</strong><br>水庭、阅读庭与连廊的 Blender 版本，与早期高墙跑酷城属于不同工程。<br><sub>Blender 原图 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-015"></a>
+<a href="../assets/unity/figure-015-39a8d2032e2f.jpg"><img src="../assets/unity/figure-015-39a8d2032e2f.jpg" width="100%" alt="旧城 R5｜坝前水庭"></a><br>
+<strong>旧城 R5｜坝前水庭</strong><br>分包下载、导入后的 Unity 画面，材质和灯光主要继承自旧城。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END early-04 -->
 ## 14 · 从雨球、涟漪到整巷雨效的分步验证｜11 月 6 日至 9 日
 
 跑酷与性能验收工具当时已有约 401 KiB 的外置包和 33 个离线测试。工具包交给唯一的 Unity 操作者使用，人物实机验证还要在本地继续执行。水效也经历了从局部到场景的接入过程：参考场景的一颗雨球包含原 Shader Graph、原材质和六张数据图，十二个时间样本能够看到水珠与流痕；下一步在隔离 Unity 工程里检查路面涟漪的开启、关闭与恢复。其间有三个边界样点用旧 CPU 路径读为 0，同一纹理的 GPU 路径却约为 0.367。这个差异说明，运行中的受雨情况还需要核对 GPU 所用的数据。
@@ -101,6 +211,23 @@
 之后，武陵主场景完成过一次可撤回的整雨预览，留下九张运行图，再恢复白天。书架灯翻倍后只有局部亮度变化，檐口的一条流痕也主要在近景可见，正常距离下的整雨观感仍不足。到这一阶段，我们取得了参考球的首批有效输入，也走通了接入和恢复的步骤；后续要继续把倒影、波纹、雨湿与流痕放到同一段画面里判断。这些记录后来成为 F3、Sample 水效与 A8 天气合流时可以回查的起点。〔E14〕
 
 
+
+<!-- UNITY_V4_FIGURES_START early-05 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-016"></a>
+<a href="../assets/unity/figure-016-d3daee355fac.jpg"><img src="../assets/unity/figure-016-d3daee355fac.jpg" width="100%" alt="原参考雨球的动态样本"></a><br>
+<strong>原参考雨球的动态样本</strong><br>参考球上可见水滴与流痕，展示局部材质的动态效果。图为原视频摘帧，完整视频随私有包提供；整景雨效仍需另验。<br><sub>Unity 原视频取帧 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-017"></a>
+<a href="../assets/unity/figure-017-6909fad39648.jpg"><img src="../assets/unity/figure-017-6909fad39648.jpg" width="100%" alt="整巷雨效的早期实机结果"></a><br>
+<strong>整巷雨效的早期实机结果</strong><br>已有可见涟漪和檐边短时效果，完整、自然的雨景尚未形成。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END early-05 -->
 ## 早期记录的断点
 
 目前保留下来的主要是 Codex 台账和部分原线程。早期角色录像、尚未同步的 EXE、MCP 早期运行器，以及各台本机当时的状态，都有未保存完整的部分。固定转角示意对应当时的测试夹具，角色动作仍以同期材料为依据；后来的环境镜头记录的是另一条工作线。

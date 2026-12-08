@@ -1,6 +1,6 @@
 # Unity｜从一间店铺到同场景的连续走览
 
-[Unity 成果总览](unity.md) · [早期工程](unity-history.md) · [渲染研发](unity-render-map.md) · [武陵地图](unity-map.md) · [一天的协作实录](../unity-run.md)
+[Unity 成果总览](unity.md) · [早期工程](unity-history.md) · [渲染研发](unity-render-map.md) · [武陵地图](unity-map.md) · [一天的协作实录](../unity-run.md) · [完整图证附录（138 项）](unity-gallery.md)
 
 地图制作最初围绕跑酷、环境和商铺展示展开，后来逐渐形成了两条工作线：一条是武陵风格街区，部分场景和构件已经放进 Unity 调整、检查；另一条以《明日方舟：终末地》的武陵城实录为参考，在 Blender 中重建局部空间，再把分散的区段接成可以连续走览的路线。
 
@@ -16,6 +16,23 @@
 
 最先交出的是一个转角场景。对照后，Agent 发现参考图是明亮日光下的深阴影，而我们的画面更像一间偏暗的大房子里亮着一个展柜。框架与檐口的材料区别、招牌的清晰度也都不足。目标因此从一件展物，逐步扩展到店前的街道、相邻建筑，以及人在行走时如何看到它们。早期 Unity 截图留下了这段街区接入工程的状态；空间和参考之间的具体对应，还要在之后逐步校准。
 
+
+<!-- UNITY_V4_FIGURES_START map-00 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-053"></a>
+<a href="../assets/unity/figure-002-ffd52899c5de.jpg"><img src="../assets/unity/figure-002-ffd52899c5de.jpg" width="100%" alt="交接时的实际项目画面"></a><br>
+<strong>交接时的实际项目画面</strong><br>交给 Dot 时已有的街区。与参考图的机位不同，用于交代当时状态，不作严格 A/B。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-054"></a>
+<a href="../assets/unity/figure-003-f1b7861838e7.jpg"><img src="../assets/unity/figure-003-f1b7861838e7.jpg" width="100%" alt="整间茶店的云端渲染"></a><br>
+<strong>整间茶店的云端渲染</strong><br>依据店铺输入制作的 Blender 渲染。几何迁入 Unity 后，程序材质、面积光和显示仍需分别处理。<br><sub>Blender 原渲 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-00 -->
 ### 02｜10 月 31 日–11 月 4 日：从店前走进院子，再回头看街区［地02］
 
 小街向外扩展时，原店和画廊之外陆续加入了修造馆、窄高楼、双层阅览楼和服务阁，由庭院与街巷连接。当时汇报的主路线约 91 个模型米，各建筑开始有不同的用途，也有了转折和停留的位置。
@@ -26,6 +43,31 @@
 
 团队开始检查构件归属，同时按当前街区重建店内局部遮挡数据、恢复旧展柜外观。11 月 4 日留下了街道、侧向和水庭的 Unity 对照。场景已经能从多个角度检查，源材质和明暗关系却仍有差异。这也促使后续比较尽量固定场景、对象和相机，让每次修改的影响能够被看清。
 
+
+<!-- UNITY_V4_FIGURES_START map-01 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-055"></a>
+<a href="../assets/unity/figure-006-4c2770cfc5b3.jpg"><img src="../assets/unity/figure-006-4c2770cfc5b3.jpg" width="100%" alt="首次通过 MCP 获取街区游戏相机画面"></a><br>
+<strong>首次通过 MCP 获取街区游戏相机画面</strong><br>Dot 通过本机 MCP 读取 Unity 场景，并取得游戏相机画面。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-056"></a>
+<a href="../assets/unity/figure-012-bbf1b97bb3ef.jpg"><img src="../assets/unity/figure-012-bbf1b97bb3ef.jpg" width="100%" alt="11 月 4 日 B3｜近地与前景"></a><br>
+<strong>11 月 4 日 B3｜近地与前景</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-057"></a>
+<a href="../assets/unity/figure-021-612d853d1aee.jpg"><img src="../assets/unity/figure-021-612d853d1aee.jpg" width="100%" alt="11 月 4 日 B3｜侧向檐口"></a><br>
+<strong>11 月 4 日 B3｜侧向檐口</strong><br>左为原版，右为候选，比较该机位中的局部变化。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-01 -->
 ### 03｜11 月 5 日：认错地图之后，留下了两个不同的分支［地03］
 
 我提到“早期的大地图”，团队先找到了约 80×48 模型米的三庭院。在这份场景里，楼梯重新接到上层，水庭的一堵大墙被改成可进入的茶歇檐廊，浅池边补了座位和台阶。沿服务楼上层走过短桥，还可以抵达阅读楼窗边。
@@ -36,6 +78,31 @@
 
 后来，环境渲染线回到了完成度更高的小街，高墙大图中的黑墙问题没有继续反复调整。这次误认留下了两项独立成果：三庭院增加上层路线，高墙坝城重排沿河空间。它们也都不同于后来按小地图定位的全城底图。保留这段区别，才能看清哪些资产和方法被继承，哪些工作实际上发生在不同项目分支里。
 
+
+<!-- UNITY_V4_FIGURES_START map-02 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-058"></a>
+<a href="../assets/unity/figure-014-549fef73288c.jpg"><img src="../assets/unity/figure-014-549fef73288c.jpg" width="100%" alt="三庭院：可编辑的 Blender 原视图"></a><br>
+<strong>三庭院：可编辑的 Blender 原视图</strong><br>水庭、阅读庭与连廊的 Blender 版本，与早期高墙跑酷城属于不同工程。<br><sub>Blender 原图 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-059"></a>
+<a href="../assets/unity/figure-059-354951978122.jpg"><img src="../assets/unity/figure-059-354951978122.jpg" width="100%" alt="三庭院：正常高度走览"></a><br>
+<strong>三庭院：正常高度走览</strong><br>与鸟瞰互补，展示正常高度的空间关系；Unity 角色的全图通行需由独立验证支持。<br><sub>Blender 原图 · 历史原件</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-060"></a>
+<a href="../assets/unity/figure-015-39a8d2032e2f.jpg"><img src="../assets/unity/figure-015-39a8d2032e2f.jpg" width="100%" alt="旧城 R5｜坝前水庭"></a><br>
+<strong>旧城 R5｜坝前水庭</strong><br>分包下载、导入后的 Unity 画面，材质和灯光主要继承自旧城。<br><sub>Unity Game · 历史原件</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-02 -->
 ### 04｜11 月 7–15 日：建筑独立制作后，怎样判断改动是否值得保留［地04］
 
 随着街区内容增多，我提出让多个子 Agent 分别制作不同部分，再交由其他 Agent 审查，最后由主协调检查合成效果。我想要的街区应当体现未来工业用途，同时保留武陵的视觉语言。对于参考中没有开放的二层空间，可以保留有厚度的不透明玻璃；建筑的完成度不必依靠把每扇窗都掏空来表现。
@@ -48,6 +115,23 @@
 
 11 月 15 日，我要求固定已经认可的 B38 建筑，用来比较光照和材质；建筑制作可以另行推进，但做光照比较时应保留同一套几何。独立制作的价值也因此更清楚：不同提案能够分别审查、保留、撤回或换到其他场景，最终仍需回到整条街的效果判断。
 
+
+<!-- UNITY_V4_FIGURES_START map-03 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-061"></a>
+<a href="../assets/unity/figure-061-1534a6dd89e0.jpg"><img src="../assets/unity/figure-061-1534a6dd89e0.jpg" width="100%" alt="翼楼 L 廊 A｜原材质"></a><br>
+<strong>翼楼 L 廊 A｜原材质</strong><br>Blender 云端基线，与下一图按同机位比较。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-062"></a>
+<a href="../assets/unity/figure-062-2cfbed289601.jpg"><img src="../assets/unity/figure-062-2cfbed289601.jpg" width="100%" alt="翼楼 L 廊 B｜白灰与深金属"></a><br>
+<strong>翼楼 L 廊 B｜白灰与深金属</strong><br>按独立候选展示，不作为已通过的公共默认版本。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-03 -->
 ### 05｜11 月 16–25 日：从桥口被挡住，到独立角色试件［地05］
 
 一座人行桥的两岸都有铺面，桥板也已经做好，连续横栏却堵住了入口，桥岸还存在约 15 厘米的落差。团队先在 Blender 打开桥口，保留原桥板和侧栏，在两端补上坡脚。
@@ -60,6 +144,12 @@
 
 至此，桥与道路已有几何检查，也有独立 Godot 试件中的操作结果。正式 Unity 武陵场景中的角色验证尚未完成。保留下来的桥面、碰撞网格和检查结果，能够作为后续接入的基础。
 
+
+<!-- UNITY_V4_FIGURES_START map-04 -->
+<a id="v4-figure-063"></a>
+<p><a href="../assets/unity/figure-063-a2b6c25f2433.jpg"><img src="../assets/unity/figure-063-a2b6c25f2433.jpg" width="100%" alt="布荫廊 B2｜桥头退让三站"></a></p>
+<p><strong>布荫廊 B2｜桥头退让三站</strong><br>桥面布局候选，图示范围为布局；引擎内碰撞需结合相应验证记录。<br><sub>Blender 原图／路线证据 · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END map-04 -->
 ### 06｜11 月 25–26 日：把分散候选装回地图，继续打磨已有街段［地06］
 
 各条线会做出能看的小包，过几天却又不清楚可以用在哪里。我因此要求先把候选装进云端已有整图，即使暂时只是试验，也要看到它与周边的关系。
@@ -70,6 +160,12 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 我也不希望地图只靠增加用途或物件来扩大。西干街补出不占主路、可以短停的凹位后，我要求优先打磨已有路段的材质。两个视角的对照显示，去掉多余弧纹后，墙脚、石地和金属更容易区分；但最抢眼的黑网格仍在。检查剖面才发现，它来自约 2–2.5 厘米宽、约 13.5 厘米深的板缝，单靠贴图无法消除。最终保留了可撤回的材质候选，路线、灯光和湿膜没有改动。这类问题需要同时看连续参考和模型结构，才能判断该改纹理还是几何。
 
+
+<!-- UNITY_V4_FIGURES_START map-05 -->
+<a id="v4-figure-064"></a>
+<p><a href="../assets/unity/figure-064-d19faf2422a2.jpg"><img src="../assets/unity/figure-064-d19faf2422a2.jpg" width="100%" alt="WH36｜可选合装定位"></a></p>
+<p><strong>WH36｜可选合装定位</strong><br>标明可选候选的位置，全图默认保持不变。<br><sub>Blender 原图／路线证据 · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END map-05 -->
 ### 07｜11 月 27 日：沿着参考视频中的行走过程建模［地07］
 
 我原本期待一觉醒来能看到更大的武陵城。后来明确下来的做法，是先观看 B 站实录的连续画面，粗估城市结构，再挑一段逐帧做细。团队在转身、过桥、进入檐下和回望的位置加密取帧，让关键空间关系有足够的参考。
@@ -80,6 +176,23 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 从石坪、架空青玻横楼、水中亮芯地标，经柱廊到荷池的部分，起初还是一片独立场景。补看两片空间之间的实录后，团队才通过木瓦门短阶、东 01 宽阶、黑横台和西 02 把它们连在一起，也修正了横台下被误做成一整片的两级水。连续画面让几种看起来都“像路”的元素得到区分：哪些是干路，哪些需要涉水，哪些只是行走时能看见的构筑物。
 
+
+<!-- UNITY_V4_FIGURES_START map-06 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-065"></a>
+<a href="../assets/unity/figure-065-65c4c733c1ee.jpg"><img src="../assets/unity/figure-065-65c4c733c1ee.jpg" width="100%" alt="穿楼柱廊至荷池｜五个既有视角"></a><br>
+<strong>穿楼柱廊至荷池｜五个既有视角</strong><br>Blender 中连续空间的视角记录，本图未提供 Unity 玩家通行验收结果。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-066"></a>
+<a href="../assets/unity/figure-066-695e20c9df92.jpg"><img src="../assets/unity/figure-066-695e20c9df92.jpg" width="100%" alt="学院前场｜四个 Blender 原视角"></a><br>
+<strong>学院前场｜四个 Blender 原视角</strong><br>同一可编辑 Blender 场景的四个透视视角，用于展示制作进度，不据此判断全部细节已完成复刻。<br><sub>Blender 普通相机 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-06 -->
 ### 08｜11 月 27–29 日：用小地图定位，再用连续画面确认走法［地08］
 
 另一位视频作者在开头打开了游戏内城区图，图中可以辨认八个片区。将中心地标与走拍左上角的小地图对应后，团队定位到了息流行道中段，并画出界石坪、息流行道、方兴衢，以及学院与市民广场另一侧的相对位置。
@@ -90,6 +203,23 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 另一次校正涉及外峡到天师桩阵、跌水宽阶和方兴衢龙池的主轴。崖坪实际位于入阵前右转、短跳下一级的位置，不能为了接通全图就贴到宽阶旁边。之后每次连接区段，团队都需要同时核对模型能否接上，以及接法是否符合参考中的位置关系。
 
+
+<!-- UNITY_V4_FIGURES_START map-07 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-067"></a>
+<a href="../assets/unity/figure-067-45eda0c5d8cd.jpg"><img src="../assets/unity/figure-067-45eda0c5d8cd.jpg" width="100%" alt="WN68｜同场分段总览"></a><br>
+<strong>WN68｜同场分段总览</strong><br>用于查看相邻区段与相对方向，图示范围为局部连通关系。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-068"></a>
+<a href="../assets/unity/figure-068-33aff2d7a3b9.jpg"><img src="../assets/unity/figure-068-33aff2d7a3b9.jpg" width="100%" alt="WN104｜学院到宏山观台"></a><br>
+<strong>WN104｜学院到宏山观台</strong><br>这是早期路线，与后来的 1,326 模型米线路分别记录长度。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-07 -->
 ### 09｜11 月 28–29 日：先完成局部走览，再接入城市底图［地09］
 
 方兴衢水街逐渐出现了几段能够连续观看的局部路线。一段沿红桌街穿桥、上旧右阶，再接茶室；另一段绕柱廊过树庭，从原白阶上高桥，最终停在一扇关闭的玻璃门前。后者留下了 77 秒、924 帧的便携导览，门内没有参考的部分保持未建，暗部仍有噪点，一些侧背面也尚未完成。
@@ -100,6 +230,23 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 把模型放进同一工程，先解决了集中查看和对照的问题。下一步才是让它们共享入口、踏面和视线，并在保存重开后仍能连续走览。这个区别后来多次成为区段接合的验收标准。
 
+
+<!-- UNITY_V4_FIGURES_START map-08 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-069"></a>
+<a href="../assets/unity/figure-069-e4539820497d.jpg"><img src="../assets/unity/figure-069-e4539820497d.jpg" width="100%" alt="方兴衢水街与树庭高廊｜六个机位"></a><br>
+<strong>方兴衢水街与树庭高廊｜六个机位</strong><br>Blender 阶段记录，展示该区段的内部路径与树庭。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-070"></a>
+<a href="../assets/unity/figure-070-89b5cc818bcc.jpg"><img src="../assets/unity/figure-070-89b5cc818bcc.jpg" width="100%" alt="方兴红桌至高桥｜同一场景的六个站点"></a><br>
+<strong>方兴红桌至高桥｜同一场景的六个站点</strong><br>同一版本中按顺序记录的一段路线，长度与其他版本分别计算。<br><sub>Blender 原图／路线证据 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-08 -->
 ### 10｜11 月 29 日：保住了影片，却丢失了最新可编辑总图［地10］
 
 这次工作区重置，是地图线遭遇的一次重要损失。前夜的画面、走览和路线知识仍在，WN181 最新整图的可编辑原件却没有找到。我追问过能否按旧 ID 恢复，也要求重建时保留已经对过的结构与细节。
@@ -112,6 +259,12 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 这次损失改变了交付顺序：先保存可编辑源与必要依赖，存到工作区之外，再取回核对并用新进程打开，完成后才计入交付。图片和影片仍是重要记录，可编辑工程则必须单独保存和验证。
 
+
+<!-- UNITY_V4_FIGURES_START map-09 -->
+<a id="v4-figure-071"></a>
+<p><a href="../assets/unity/figure-071-3a47ccbc7f1c.jpg"><img src="../assets/unity/figure-071-3a47ccbc7f1c.jpg" width="100%" alt="WN185｜找回原低桥与原湿界"></a></p>
+<p><strong>WN185｜找回原低桥与原湿界</strong><br>此片段已经恢复；WN181 整体是否找回，不能由这一局部恢复推定。<br><sub>Blender 原图／路线证据 · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END map-09 -->
 ### 11｜11 月 30 日–12 月 2 日：下站街的树位错误，牵出了店面与树床的重做［地11］
 
 我曾用中心带龙的地标过于粗糙来举例，要求回到相应实录逐段检查，而非只照着我发送的一张图再做一次临摹。下站到绿商街的一轮制作，最清楚地体现了这个问题。
@@ -124,6 +277,23 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 同样的检查方法也用到了其他区段。学院右侧课廊的底层不再是一整面封墙，柱子与廊下进深重新显露，但柱列仍不如实机细密。方兴衢龙池北岸的两株柳重新落到长花床上，悬空的旧叶幕被撤去，池后的大面积空缺仍待补全。绿商上坪另一株新树的分杈像杆子，因此继续保留旧树。这一轮并非所有改件都被采用；我在验收中更关注的，是位置、比例和相互关系是否比上一版准确。
 
+
+<!-- UNITY_V4_FIGURES_START map-10 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-072"></a>
+<a href="../assets/unity/figure-072-4f7c9b1ef22e.jpg"><img src="../assets/unity/figure-072-4f7c9b1ef22e.jpg" width="100%" alt="下站至绿商街｜同一路段采样"></a><br>
+<strong>下站至绿商街｜同一路段采样</strong><br>根据连续参考，调整树、树床与店铺的前后关系。<br><sub>Blender 普通相机 · 12/01 · 地11</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-073"></a>
+<a href="../assets/unity/figure-073-ca38b536e645.jpg"><img src="../assets/unity/figure-073-ca38b536e645.jpg" width="100%" alt="下站—绿商街｜原灯光下的三机位检查"></a><br>
+<strong>下站—绿商街｜原灯光下的三机位检查</strong><br>保留原灯光，观察几何和树位变化；远端与背阴处仍有不足。<br><sub>Blender 同眼 · 12/01 · 地11</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-10 -->
 ### 12｜12 月 3 日：把接通路线与沿路精修分成两条工作线［地12］
 
 我曾追问整城完成了多少。一次历史答复估计骨架完成三至四成、精修一成，但同时注明没有可用的面积分母，24 个场景条目中还混有参考、归档和同一区域的不同工作版。这个估计促使我重新考虑组织方式，却不足以作为作品集中的完成比例。
@@ -156,6 +326,23 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 12 月 6 日，工作区再次重置。已经归档的绿商路线、墙与树冠能够重新取回并打开；方兴未归档的窗试稿却只能依照幸存测量重做、补存。11 月 29 日之后建立的保存流程减轻了损失，但临时试稿仍有遗漏，持续归档还需要落实到每一轮工作中。
 
+
+<!-- UNITY_V4_FIGURES_START map-11 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-074"></a>
+<a href="../assets/unity/figure-074-bc54357afa87.jpg"><img src="../assets/unity/figure-074-bc54357afa87.jpg" width="100%" alt="竹溪—学院—绿商—林荫院｜原相机线路"></a><br>
+<strong>竹溪—学院—绿商—林荫院｜原相机线路</strong><br>1,326 为模型路线长度，共用路段只计一次，不作为游戏比例尺。<br><sub>Blender 路线图 · 历史原件</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-075"></a>
+<a href="../assets/unity/figure-075-d48d65f3ea4a.jpg"><img src="../assets/unity/figure-075-d48d65f3ea4a.jpg" width="100%" alt="学院交界｜十秒原视频片段"></a><br>
+<strong>学院交界｜十秒原视频片段</strong><br>图为十秒接缝片段的摘帧，视频收录在私有媒体包中；现有图证未提供 14 分半完整路线长片。<br><sub>Blender 原视频取帧 · 历史原件</sub>
+</td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-11 -->
 ### 15｜12 月 8 日：继续接路、补回旧景，也保留未通过的候选［地15］
 
 北区二塘的第一组画面依次展示了白坪、两跑实阶和上坪。普通相机沿约 41 秒的路线行进，在现有模型中接上此前分开的高地。随后，旧亭、枝冠、下庭，以及对岸坝楼和深檐陆续回到正确位置，回望时的空缺得到了一部分填补。这一轮保存重开后的记录明确注明：补的是景物，没有新增路线。
@@ -170,6 +357,43 @@ WH33 将池边前场、上层阅览廊和五槽溢流墙放到旧街东端的同
 
 同一天，也有既有路线因局部踏面无法支撑落脚而未通过。几何未变、只因镜头调整而显得顺滑的版本，也没有记为模型改善。把这些未通过的检查留在记录里，后续制作才有依据判断究竟应该改路线、改模型，还是重新选择观察方式。
 
+
+<!-- UNITY_V4_FIGURES_START map-12 -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-076"></a>
+<a href="../assets/unity/figure-076-538b24d0cbae.jpg"><img src="../assets/unity/figure-076-538b24d0cbae.jpg" width="100%" alt="二塘至双白阶 · 连续走览的四个机位"></a><br>
+<strong>二塘至双白阶 · 连续走览的四个机位</strong><br>从二塘白坪沿两段白阶走到上坪，续段约 41 秒；入口和远景缺口仍可见。<br><sub>Blender 武陵 · 20:19 · 路线证据 · D08-115</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-077"></a>
+<a href="../assets/unity/figure-077-f3786cff0333.jpg"><img src="../assets/unity/figure-077-f3786cff0333.jpg" width="100%" alt="双白阶 · 旧亭和坝楼 · 同机位前后"></a><br>
+<strong>双白阶 · 旧亭和坝楼 · 同机位前后</strong><br>先恢复亭与树，再恢复坝楼深檐；原路线长度不变。<br><sub>Blender 武陵 · 20:35 · 同位前后 · D08-126</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-078"></a>
+<a href="../assets/unity/figure-078-00cc9f3a63e2.jpg"><img src="../assets/unity/figure-078-00cc9f3a63e2.jpg" width="100%" alt="高坝后续导览 · 双牌短阶"></a><br>
+<strong>高坝后续导览 · 双牌短阶</strong><br>沿已有路线继续加入灰廊、双牌与高坝台阶，记录来自可编辑的 Blender 相机路线。<br><sub>Blender 武陵 · 20:44 · 对应原帧 · D08-133</sub>
+</td>
+<td width="50%" valign="top">
+<a id="v4-figure-079"></a>
+<a href="../assets/unity/figure-079-84b1cb12ce8d.jpg"><img src="../assets/unity/figure-079-84b1cb12ce8d.jpg" width="100%" alt="高坝后续导览 · 第二坝阶"></a><br>
+<strong>高坝后续导览 · 第二坝阶</strong><br>沿已有路线继续加入灰廊、双牌与高坝台阶，记录来自可编辑的 Blender 相机路线。<br><sub>Blender 武陵 · 20:44 · 对应原帧 · D08-134</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a id="v4-figure-080"></a>
+<a href="../assets/unity/figure-080-2d085c3678c1.jpg"><img src="../assets/unity/figure-080-2d085c3678c1.jpg" width="100%" alt="供电水庭 · 绕伞桌再回池边"></a><br>
+<strong>供电水庭 · 绕伞桌再回池边</strong><br>在原供电水庭绕过绿伞桌后返回池边，记录三个普通机位；远景仍有明显留白。<br><sub>Blender 武陵 · 20:38 · 路线证据 · D08-129</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+<!-- UNITY_V4_FIGURES_END map-12 -->
 ### 把地图放回整个 Unity 项目
 
 这段经历先后涉及服务动作系统的高墙水街、从一间店铺扩展出的三庭院、可独立运行的桥面试件、支持开关候选的云端小街，以及依据视频空间关系重建的城内路线。它们继承了部分资产和方法，也存在独立分支与重新制作的过程。

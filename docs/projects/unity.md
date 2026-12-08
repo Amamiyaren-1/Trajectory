@@ -1,5 +1,11 @@
 # Unity｜从角色动作到整景研发与长期协作
 
+<!-- UNITY_V4_FIGURES_START overview-cover -->
+<a id="unity-v4-cover"></a>
+<p><a href="../assets/unity/cover-oasis-a8-a2ddb4e9c67d.png"><img src="../assets/unity/cover-oasis-a8-a2ddb4e9c67d.png" width="100%" alt="Oasis A8 自有院廊望向 Sample 帐外，Unity 游戏相机画面"></a></p>
+<p><em>Oasis A8 自有院廊望向 Sample 帐外 · Unity 游戏相机画面</em><br><sub>Oasis 原场景与资产由 Unity 提供；新增院廊、地面和植被的制作过程见下文。</sub></p>
+<!-- UNITY_V4_FIGURES_END overview-cover -->
+
 **Unity · Movement、渲染与武陵地图**
 
 这段记录从目前能定位到的 2026 年 9 月 21 日工程版本开始，写到 12 月 8 日晚的实拍和工作状态。最初我想让角色在场景里顺畅地移动、攀爬和翻越，后来开始改善跑酷视频的环境观感，再逐渐展开渲染研发与武陵地图制作。在这个过程中，我也不断调整与 Codex、Dot 及子 Agent 协作的方式。
@@ -7,8 +13,14 @@
 下面先介绍现在能展示的成果，再按时间展开具体经过：当时遇到了什么问题，我为什么调整方向，改动之后又发生了什么。9 月 21 日是现有档案的起点，项目的确切创立日期还需要更早的材料；跨夜协作则按实际执行、暂停和恢复分别记录。
 
 
-[早期动作与首次接手](unity-history.md) · [渲染研发历程](unity-render-map.md) · [武陵地图历程](unity-map.md) · [多 Agent 工作流及一天实录](../unity-run.md)
+[早期动作与首次接手](unity-history.md) · [渲染研发历程](unity-render-map.md) · [武陵地图历程](unity-map.md) · [多 Agent 工作流及一天实录](../unity-run.md) · [完整图证附录（138 项）](unity-gallery.md)
 
+
+<!-- UNITY_V4_FIGURES_START overview-00 -->
+<a id="v4-figure-000"></a>
+<p><a href="../assets/unity/figure-000-d6d7f13d3528.jpg"><img src="../assets/unity/figure-000-d6d7f13d3528.jpg" width="100%" alt="Oasis A8｜同一条正常第一人称路线"></a></p>
+<p><strong>Oasis A8｜同一条正常第一人称路线</strong><br>保留官方 Sample 的原有场景与画质，接入自制的石木侧龛、地面和植被。<br><sub>Unity Game · 历史原件</sub></p>
+<!-- UNITY_V4_FIGURES_END overview-00 -->
 ## 现在能展示到什么程度
 
 | 成果 | 当前进展 | 后续问题与适用范围 |
