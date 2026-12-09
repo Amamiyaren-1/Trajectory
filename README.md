@@ -8,7 +8,7 @@ Trajectory 保存这五条项目线的开发轨迹。我把当时的任务、工
 
 [Dot 开发实践](#dot) · [MultiAgent 的真实应用](#multiagent) · [五个项目的发展史](#projects) · [经验与评测](#learning)
 
-**[建议先读 → 按关注方向阅读](docs/profile.md)** · Coding Agent 实践：工具接口、Skills、上下文管理、长程任务评测、开发轨迹与反馈积累。
+**[→ 按关注方向阅读](docs/profile.md)** · Coding Agent 实践：工具接口、Skills、上下文管理、长程任务评测、开发轨迹与反馈积累。
 
 <table>
   <tr>
